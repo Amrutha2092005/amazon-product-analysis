@@ -1,0 +1,1441 @@
+product_id,product_name,category,list_price,sale_price,discount,rating,review_count
+P00001,Wireless earbuds · Model 001,Electronics,2926.0,1888.0,0.354751,3.1,76
+P00002,Electric kettle · Model 001,Home & Kitchen,1379.0,941.0,0.317621,3.6,11
+P00003,Study guide · Model 001,Books,237.0,195.0,0.177215,4.5,52
+P00004,Skin care kit · Model 001,Beauty,1058.0,925.0,0.125709,2.7,29
+P00005,Cotton shirt · Model 001,Apparel,1430.0,1339.0,0.063636,4.3,342
+P00006,Training mat · Model 001,Sports,1913.0,1193.0,0.376372,2.7,477
+P00007,Puzzle set · Model 001,Toys,999.0,629.0,0.37037,4.3,63
+P00008,Desk organizer · Model 001,Office,481.0,370.0,0.230769,4.5,171
+P00009,Car vacuum · Model 001,Automotive,2606.0,2351.0,0.097851,2.7,44
+P00010,Coffee sampler · Model 001,Grocery,339.0,224.0,0.339233,4.9,21
+P00011,Planter set · Model 001,Garden,665.0,598.0,0.100752,4.8,52
+P00012,Walking shoes · Model 001,Footwear,3612.0,2836.0,0.214839,4.2,74
+P00013,Wireless earbuds · Model 002,Electronics,3825.0,2285.0,0.402614,4.9,573
+P00014,Electric kettle · Model 002,Home & Kitchen,1743.0,1027.0,0.410786,4.7,27
+P00015,Study guide · Model 002,Books,753.0,589.0,0.217795,4.1,19
+P00016,Skin care kit · Model 002,Beauty,785.0,613.0,0.219108,3.8,2269
+P00017,Cotton shirt · Model 002,Apparel,922.0,805.0,0.126898,3.9,83
+P00018,Training mat · Model 002,Sports,673.0,490.0,0.271917,4.5,69
+P00019,Puzzle set · Model 002,Toys,661.0,600.0,0.092284,,81
+P00020,Desk organizer · Model 002,Office,766.0,609.0,0.204961,3.8,45
+P00021,Car vacuum · Model 002,Automotive,2753.0,2176.0,0.20959,4.1,57
+P00022,Coffee sampler · Model 002,Grocery,405.0,383.0,0.054321,4.0,72
+P00023,Planter set · Model 002,Garden,1047.0,729.0,0.303725,4.0,29
+P00024,Walking shoes · Model 002,Footwear,2693.0,1555.0,0.422577,4.7,74
+P00025,Wireless earbuds · Model 003,Electronics,4439.0,2572.0,0.42059,4.3,190
+P00026,Electric kettle · Model 003,Home & Kitchen,1635.0,1185.0,0.275229,4.2,652
+P00027,Study guide · Model 003,Books,364.0,251.0,0.31044,4.0,60
+P00028,Skin care kit · Model 003,Beauty,1184.0,1065.0,0.100507,4.6,147
+P00029,Cotton shirt · Model 003,Apparel,1357.0,1101.0,0.188651,4.7,48
+P00030,Training mat · Model 003,Sports,843.0,794.0,0.058126,4.3,685
+P00031,Puzzle set · Model 003,Toys,467.0,317.0,0.321199,3.8,102
+P00032,Desk organizer · Model 003,Office,556.0,346.0,0.377698,3.6,343
+P00033,Car vacuum · Model 003,Automotive,2053.0,1904.0,0.072577,4.1,151
+P00034,Coffee sampler · Model 003,Grocery,703.0,503.0,0.284495,3.8,32
+P00035,Planter set · Model 003,Garden,1244.0,1165.0,0.063505,3.6,191
+P00036,Walking shoes · Model 003,Footwear,1566.0,1468.0,0.06258,3.5,170
+P00037,Wireless earbuds · Model 004,Electronics,2486.0,1589.0,0.360821,4.5,36
+P00038,Electric kettle · Model 004,Home & Kitchen,1634.0,1335.0,0.182987,,81
+P00039,Study guide · Model 004,Books,309.0,222.0,0.281553,3.8,282
+P00040,Skin care kit · Model 004,Beauty,1207.0,1015.0,0.159072,3.8,69
+P00041,Cotton shirt · Model 004,Apparel,605.0,362.0,0.401653,3.2,88
+P00042,Training mat · Model 004,Sports,1402.0,1278.0,0.088445,4.4,18
+P00043,Puzzle set · Model 004,Toys,780.0,465.0,0.403846,3.5,47
+P00044,Desk organizer · Model 004,Office,564.0,428.0,0.241135,3.8,166
+P00045,Car vacuum · Model 004,Automotive,2041.0,1564.0,0.233709,3.3,42
+P00046,Coffee sampler · Model 004,Grocery,598.0,552.0,0.076923,4.3,76
+P00047,Planter set · Model 004,Garden,1240.0,978.0,0.21129,4.6,29
+P00048,Walking shoes · Model 004,Footwear,2338.0,1871.0,0.199743,3.4,80
+P00049,Wireless earbuds · Model 005,Electronics,3491.0,2831.0,0.189058,3.4,19
+P00050,Electric kettle · Model 005,Home & Kitchen,983.0,665.0,0.323499,4.1,16
+P00051,Study guide · Model 005,Books,415.0,234.0,0.436145,4.6,19
+P00052,Skin care kit · Model 005,Beauty,674.0,623.0,0.075668,4.2,483
+P00053,Cotton shirt · Model 005,Apparel,1178.0,746.0,0.366723,4.5,
+P00054,Training mat · Model 005,Sports,2040.0,1705.0,0.164216,4.1,101
+P00055,Puzzle set · Model 005,Toys,979.0,777.0,0.206333,3.4,20
+P00056,Desk organizer · Model 005,Office,944.0,788.0,0.165254,3.8,95
+P00057,Car vacuum · Model 005,Automotive,2433.0,1847.0,0.240855,,11
+P00058,Coffee sampler · Model 005,Grocery,688.0,411.0,0.402616,4.0,3
+P00059,Planter set · Model 005,Garden,1143.0,959.0,0.16098,3.6,531
+P00060,Walking shoes · Model 005,Footwear,1346.0,787.0,0.415305,4.3,353
+P00061,Wireless earbuds · Model 006,Electronics,2636.0,1638.0,0.378604,3.8,239
+P00062,Electric kettle · Model 006,Home & Kitchen,1672.0,1368.0,0.181818,3.7,57
+P00063,Study guide · Model 006,Books,239.0,227.0,0.050209,3.6,7
+P00064,Skin care kit · Model 006,Beauty,1214.0,817.0,0.327018,4.1,136
+P00065,Cotton shirt · Model 006,Apparel,784.0,566.0,0.278061,3.9,46
+P00066,Training mat · Model 006,Sports,2023.0,1251.0,0.381611,3.6,226
+P00067,Puzzle set · Model 006,Toys,1058.0,934.0,0.117202,3.4,97
+P00068,Desk organizer · Model 006,Office,401.0,267.0,0.334165,3.7,18
+P00069,Car vacuum · Model 006,Automotive,1400.0,1189.0,0.150714,2.5,70
+P00070,Coffee sampler · Model 006,Grocery,713.0,660.0,0.074334,4.1,113
+P00071,Planter set · Model 006,Garden,725.0,605.0,0.165517,4.1,15
+P00072,Walking shoes · Model 006,Footwear,1202.0,762.0,0.366057,4.5,10
+P00073,Wireless earbuds · Model 007,Electronics,4436.0,3117.0,0.29734,3.0,171
+P00074,Electric kettle · Model 007,Home & Kitchen,1957.0,1671.0,0.146142,3.6,77
+P00075,Study guide · Model 007,Books,448.0,346.0,0.227679,4.4,27
+P00076,Skin care kit · Model 007,Beauty,887.0,596.0,0.328072,,69
+P00077,Cotton shirt · Model 007,Apparel,1549.0,1473.0,0.049064,4.8,73
+P00078,Training mat · Model 007,Sports,1215.0,983.0,0.190947,4.0,94
+P00079,Puzzle set · Model 007,Toys,754.0,654.0,0.132626,3.0,255
+P00080,Desk organizer · Model 007,Office,381.0,288.0,0.244094,3.5,161
+P00081,Car vacuum · Model 007,Automotive,1282.0,889.0,0.306552,3.6,2048
+P00082,Coffee sampler · Model 007,Grocery,628.0,455.0,0.275478,4.3,39
+P00083,Planter set · Model 007,Garden,999.0,830.0,0.169169,4.0,55
+P00084,Walking shoes · Model 007,Footwear,2753.0,1758.0,0.361424,3.2,748
+P00085,Wireless earbuds · Model 008,Electronics,4043.0,2132.0,0.472669,3.2,14
+P00086,Electric kettle · Model 008,Home & Kitchen,1882.0,1777.0,0.055792,4.1,72
+P00087,Study guide · Model 008,Books,706.0,457.0,0.352691,4.9,312
+P00088,Skin care kit · Model 008,Beauty,997.0,718.0,0.27984,4.0,472
+P00089,Cotton shirt · Model 008,Apparel,1441.0,1243.0,0.137405,4.1,106
+P00090,Training mat · Model 008,Sports,1245.0,742.0,0.404016,4.7,202
+P00091,Puzzle set · Model 008,Toys,876.0,554.0,0.36758,3.6,115
+P00092,Desk organizer · Model 008,Office,495.0,469.0,0.052525,4.0,35
+P00093,Car vacuum · Model 008,Automotive,1091.0,1043.0,0.043996,2.7,165
+P00094,Coffee sampler · Model 008,Grocery,414.0,290.0,0.299517,3.6,101
+P00095,Planter set · Model 008,Garden,679.0,612.0,0.098675,,19
+P00096,Walking shoes · Model 008,Footwear,2434.0,2073.0,0.148316,4.3,150
+P00097,Wireless earbuds · Model 009,Electronics,2926.0,1437.0,0.508886,3.8,168
+P00098,Electric kettle · Model 009,Home & Kitchen,2561.0,2068.0,0.192503,4.3,498
+P00099,Study guide · Model 009,Books,742.0,559.0,0.246631,3.6,283
+P00100,Skin care kit · Model 009,Beauty,862.0,739.0,0.142691,4.1,59
+P00101,Cotton shirt · Model 009,Apparel,566.0,385.0,0.319788,4.6,28
+P00102,Training mat · Model 009,Sports,1483.0,880.0,0.406608,3.9,296
+P00103,Puzzle set · Model 009,Toys,770.0,562.0,0.27013,4.6,101
+P00104,Desk organizer · Model 009,Office,433.0,398.0,0.080831,4.5,37
+P00105,Car vacuum · Model 009,Automotive,2390.0,1775.0,0.257322,3.7,423
+P00106,Coffee sampler · Model 009,Grocery,719.0,480.0,0.332406,3.6,
+P00107,Planter set · Model 009,Garden,877.0,523.0,0.403649,4.2,228
+P00108,Walking shoes · Model 009,Footwear,3668.0,2085.0,0.43157,4.6,141
+P00109,Wireless earbuds · Model 010,Electronics,3227.0,1434.0,0.555624,3.0,14
+P00110,Electric kettle · Model 010,Home & Kitchen,1747.0,1100.0,0.370349,3.5,145
+P00111,Study guide · Model 010,Books,299.0,188.0,0.371237,4.2,200
+P00112,Skin care kit · Model 010,Beauty,454.0,424.0,0.066079,3.8,41
+P00113,Cotton shirt · Model 010,Apparel,1502.0,938.0,0.375499,4.0,14
+P00114,Training mat · Model 010,Sports,745.0,547.0,0.265772,,146
+P00115,Puzzle set · Model 010,Toys,1032.0,685.0,0.33624,4.2,129
+P00116,Desk organizer · Model 010,Office,685.0,648.0,0.054015,4.4,69
+P00117,Car vacuum · Model 010,Automotive,2491.0,2079.0,0.165395,3.6,21
+P00118,Coffee sampler · Model 010,Grocery,579.0,413.0,0.286701,4.9,39
+P00119,Planter set · Model 010,Garden,721.0,581.0,0.194175,3.8,105
+P00120,Walking shoes · Model 010,Footwear,1403.0,875.0,0.376336,4.2,184
+P00121,Wireless earbuds · Model 011,Electronics,3156.0,2555.0,0.190431,3.6,223
+P00122,Electric kettle · Model 011,Home & Kitchen,2059.0,1838.0,0.107334,4.2,134
+P00123,Study guide · Model 011,Books,521.0,325.0,0.3762,3.1,138
+P00124,Skin care kit · Model 011,Beauty,486.0,309.0,0.364198,3.9,15
+P00125,Cotton shirt · Model 011,Apparel,1524.0,1350.0,0.114173,4.3,49
+P00126,Training mat · Model 011,Sports,1094.0,858.0,0.215722,4.4,129
+P00127,Puzzle set · Model 011,Toys,354.0,276.0,0.220339,4.0,84
+P00128,Desk organizer · Model 011,Office,748.0,483.0,0.354278,4.3,21
+P00129,Car vacuum · Model 011,Automotive,2128.0,1404.0,0.340226,4.0,160
+P00130,Coffee sampler · Model 011,Grocery,547.0,445.0,0.186472,2.8,54
+P00131,Planter set · Model 011,Garden,858.0,596.0,0.305361,3.9,163
+P00132,Walking shoes · Model 011,Footwear,3651.0,2244.0,0.385374,4.2,173
+P00133,Wireless earbuds · Model 012,Electronics,3763.0,2852.0,0.242094,,297
+P00134,Electric kettle · Model 012,Home & Kitchen,2544.0,2375.0,0.066431,4.5,51
+P00135,Study guide · Model 012,Books,498.0,285.0,0.427711,4.5,74
+P00136,Skin care kit · Model 012,Beauty,1192.0,1041.0,0.126678,4.5,50
+P00137,Cotton shirt · Model 012,Apparel,1065.0,829.0,0.221596,4.6,59
+P00138,Training mat · Model 012,Sports,1004.0,851.0,0.15239,4.3,62
+P00139,Puzzle set · Model 012,Toys,602.0,406.0,0.325581,3.3,44
+P00140,Desk organizer · Model 012,Office,309.0,296.0,0.042071,3.9,2897
+P00141,Car vacuum · Model 012,Automotive,1740.0,1640.0,0.057471,4.1,37
+P00142,Coffee sampler · Model 012,Grocery,622.0,374.0,0.398714,3.7,223
+P00143,Planter set · Model 012,Garden,906.0,750.0,0.172185,3.5,310
+P00144,Walking shoes · Model 012,Footwear,2159.0,1254.0,0.419176,4.5,246
+P00145,Wireless earbuds · Model 013,Electronics,1847.0,994.0,0.46183,3.8,49
+P00146,Electric kettle · Model 013,Home & Kitchen,837.0,720.0,0.139785,4.3,121
+P00147,Study guide · Model 013,Books,480.0,432.0,0.1,4.4,21
+P00148,Skin care kit · Model 013,Beauty,609.0,359.0,0.410509,2.7,464
+P00149,Cotton shirt · Model 013,Apparel,524.0,419.0,0.200382,3.9,66
+P00150,Training mat · Model 013,Sports,1224.0,975.0,0.203431,2.8,160
+P00151,Puzzle set · Model 013,Toys,889.0,793.0,0.107987,4.6,53
+P00152,Desk organizer · Model 013,Office,836.0,708.0,0.15311,,1061
+P00153,Car vacuum · Model 013,Automotive,1308.0,1068.0,0.183486,4.0,143
+P00154,Coffee sampler · Model 013,Grocery,231.0,222.0,0.038961,3.9,61
+P00155,Planter set · Model 013,Garden,615.0,528.0,0.141463,3.0,201
+P00156,Walking shoes · Model 013,Footwear,3461.0,3145.0,0.091303,3.3,39
+P00157,Wireless earbuds · Model 014,Electronics,5295.0,3941.0,0.255713,3.8,27
+P00158,Electric kettle · Model 014,Home & Kitchen,1045.0,749.0,0.283254,4.4,159
+P00159,Study guide · Model 014,Books,353.0,216.0,0.388102,3.8,
+P00160,Skin care kit · Model 014,Beauty,1031.0,695.0,0.325897,4.7,119
+P00161,Cotton shirt · Model 014,Apparel,817.0,650.0,0.204406,3.6,60
+P00162,Training mat · Model 014,Sports,1825.0,1652.0,0.094795,3.9,35
+P00163,Puzzle set · Model 014,Toys,830.0,695.0,0.162651,3.7,117
+P00164,Desk organizer · Model 014,Office,509.0,391.0,0.231827,4.7,252
+P00165,Car vacuum · Model 014,Automotive,2778.0,1726.0,0.37869,3.5,73
+P00166,Coffee sampler · Model 014,Grocery,400.0,357.0,0.1075,4.1,71
+P00167,Planter set · Model 014,Garden,491.0,322.0,0.344196,3.7,28
+P00168,Walking shoes · Model 014,Footwear,3681.0,2703.0,0.265689,4.6,68
+P00169,Wireless earbuds · Model 015,Electronics,3436.0,2864.0,0.166473,3.9,179
+P00170,Electric kettle · Model 015,Home & Kitchen,1408.0,1274.0,0.09517,3.1,37
+P00171,Study guide · Model 015,Books,326.0,186.0,0.429448,,16
+P00172,Skin care kit · Model 015,Beauty,547.0,496.0,0.093236,3.9,150
+P00173,Cotton shirt · Model 015,Apparel,1180.0,769.0,0.348305,3.1,350
+P00174,Training mat · Model 015,Sports,1372.0,1247.0,0.091108,3.6,52
+P00175,Puzzle set · Model 015,Toys,485.0,273.0,0.437113,3.1,32
+P00176,Desk organizer · Model 015,Office,769.0,685.0,0.109233,3.0,146
+P00177,Car vacuum · Model 015,Automotive,2603.0,2065.0,0.206685,3.8,17
+P00178,Coffee sampler · Model 015,Grocery,632.0,411.0,0.349684,4.8,321
+P00179,Planter set · Model 015,Garden,1015.0,725.0,0.285714,4.3,130
+P00180,Walking shoes · Model 015,Footwear,3414.0,2588.0,0.241945,3.2,35
+P00181,Wireless earbuds · Model 016,Electronics,5159.0,2649.0,0.486528,3.5,53
+P00182,Electric kettle · Model 016,Home & Kitchen,977.0,729.0,0.253838,4.1,68
+P00183,Study guide · Model 016,Books,507.0,330.0,0.349112,3.7,52
+P00184,Skin care kit · Model 016,Beauty,1302.0,817.0,0.372504,3.5,285
+P00185,Cotton shirt · Model 016,Apparel,1137.0,692.0,0.391381,4.1,1
+P00186,Training mat · Model 016,Sports,1302.0,771.0,0.407834,3.1,130
+P00187,Puzzle set · Model 016,Toys,396.0,282.0,0.287879,2.8,144
+P00188,Desk organizer · Model 016,Office,720.0,475.0,0.340278,2.8,65
+P00189,Car vacuum · Model 016,Automotive,1193.0,1129.0,0.053646,3.2,118
+P00190,Coffee sampler · Model 016,Grocery,416.0,388.0,0.067308,,159
+P00191,Planter set · Model 016,Garden,827.0,731.0,0.116082,3.7,137
+P00192,Walking shoes · Model 016,Footwear,2868.0,2112.0,0.263598,3.6,185
+P00193,Wireless earbuds · Model 017,Electronics,2567.0,1828.0,0.287885,4.9,34
+P00194,Electric kettle · Model 017,Home & Kitchen,1467.0,1039.0,0.291752,4.2,145
+P00195,Study guide · Model 017,Books,298.0,250.0,0.161074,4.4,90
+P00196,Skin care kit · Model 017,Beauty,602.0,557.0,0.074751,3.3,51
+P00197,Cotton shirt · Model 017,Apparel,1100.0,1039.0,0.055455,4.3,10
+P00198,Training mat · Model 017,Sports,1195.0,828.0,0.307113,3.8,108
+P00199,Puzzle set · Model 017,Toys,823.0,715.0,0.131227,4.0,123
+P00200,Desk organizer · Model 017,Office,632.0,453.0,0.283228,3.8,5131
+P00201,Car vacuum · Model 017,Automotive,1499.0,1196.0,0.202135,3.9,99
+P00202,Coffee sampler · Model 017,Grocery,609.0,587.0,0.036125,4.7,14
+P00203,Planter set · Model 017,Garden,998.0,579.0,0.41984,3.9,199
+P00204,Walking shoes · Model 017,Footwear,1642.0,1335.0,0.186967,3.2,908
+P00205,Wireless earbuds · Model 018,Electronics,5564.0,2811.0,0.494788,4.5,85
+P00206,Electric kettle · Model 018,Home & Kitchen,1002.0,684.0,0.317365,3.6,22
+P00207,Study guide · Model 018,Books,510.0,411.0,0.194118,3.2,10
+P00208,Skin care kit · Model 018,Beauty,1084.0,855.0,0.211255,3.9,98
+P00209,Cotton shirt · Model 018,Apparel,977.0,772.0,0.209826,,290
+P00210,Training mat · Model 018,Sports,1063.0,949.0,0.107244,3.0,68
+P00211,Puzzle set · Model 018,Toys,566.0,475.0,0.160777,4.4,114
+P00212,Desk organizer · Model 018,Office,622.0,354.0,0.430868,3.6,
+P00213,Car vacuum · Model 018,Automotive,2809.0,1738.0,0.381274,3.4,99
+P00214,Coffee sampler · Model 018,Grocery,575.0,332.0,0.422609,3.4,23
+P00215,Planter set · Model 018,Garden,469.0,265.0,0.434968,4.1,4
+P00216,Walking shoes · Model 018,Footwear,1188.0,733.0,0.382997,4.9,29
+P00217,Wireless earbuds · Model 019,Electronics,1889.0,1220.0,0.354156,4.5,192
+P00218,Electric kettle · Model 019,Home & Kitchen,1654.0,1277.0,0.227932,4.4,9
+P00219,Study guide · Model 019,Books,250.0,155.0,0.38,3.1,20
+P00220,Skin care kit · Model 019,Beauty,927.0,571.0,0.384035,4.3,73
+P00221,Cotton shirt · Model 019,Apparel,775.0,617.0,0.203871,4.8,9
+P00222,Training mat · Model 019,Sports,1251.0,1049.0,0.161471,4.0,135
+P00223,Puzzle set · Model 019,Toys,607.0,440.0,0.275124,4.1,12
+P00224,Desk organizer · Model 019,Office,983.0,562.0,0.428281,4.4,79
+P00225,Car vacuum · Model 019,Automotive,1711.0,1554.0,0.091759,4.4,125
+P00226,Coffee sampler · Model 019,Grocery,344.0,275.0,0.200581,3.9,206
+P00227,Planter set · Model 019,Garden,453.0,333.0,0.264901,3.9,42
+P00228,Walking shoes · Model 019,Footwear,3214.0,2087.0,0.350653,,160
+P00229,Wireless earbuds · Model 020,Electronics,2897.0,1353.0,0.532965,3.5,82
+P00230,Electric kettle · Model 020,Home & Kitchen,1260.0,1005.0,0.202381,3.3,184
+P00231,Study guide · Model 020,Books,434.0,363.0,0.163594,4.0,263
+P00232,Skin care kit · Model 020,Beauty,943.0,724.0,0.232238,2.9,1607
+P00233,Cotton shirt · Model 020,Apparel,1514.0,1461.0,0.035007,3.7,211
+P00234,Training mat · Model 020,Sports,1456.0,1391.0,0.044643,2.9,62
+P00235,Puzzle set · Model 020,Toys,383.0,331.0,0.13577,3.8,647
+P00236,Desk organizer · Model 020,Office,510.0,354.0,0.305882,3.7,249
+P00237,Car vacuum · Model 020,Automotive,1518.0,1398.0,0.079051,3.6,8
+P00238,Coffee sampler · Model 020,Grocery,465.0,423.0,0.090323,3.9,303
+P00239,Planter set · Model 020,Garden,1082.0,648.0,0.401109,4.0,58
+P00240,Walking shoes · Model 020,Footwear,1365.0,1286.0,0.057875,3.3,31
+P00241,Wireless earbuds · Model 021,Electronics,2968.0,2471.0,0.167453,4.1,125
+P00242,Electric kettle · Model 021,Home & Kitchen,2622.0,2351.0,0.103356,3.7,19
+P00243,Study guide · Model 021,Books,244.0,152.0,0.377049,4.0,34
+P00244,Skin care kit · Model 021,Beauty,1426.0,1132.0,0.206171,3.9,20
+P00245,Cotton shirt · Model 021,Apparel,813.0,777.0,0.04428,4.3,84
+P00246,Training mat · Model 021,Sports,1781.0,1337.0,0.249298,4.0,122
+P00247,Puzzle set · Model 021,Toys,951.0,920.0,0.032597,,140
+P00248,Desk organizer · Model 021,Office,909.0,862.0,0.051705,3.2,132
+P00249,Car vacuum · Model 021,Automotive,2063.0,1415.0,0.314106,4.6,89
+P00250,Coffee sampler · Model 021,Grocery,696.0,529.0,0.239943,4.3,45
+P00251,Planter set · Model 021,Garden,808.0,763.0,0.055693,3.2,37
+P00252,Walking shoes · Model 021,Footwear,2385.0,1630.0,0.316562,4.4,123
+P00253,Wireless earbuds · Model 022,Electronics,5737.0,3666.0,0.36099,3.5,118
+P00254,Electric kettle · Model 022,Home & Kitchen,919.0,863.0,0.060936,4.8,1164
+P00255,Study guide · Model 022,Books,657.0,509.0,0.225266,4.5,18
+P00256,Skin care kit · Model 022,Beauty,724.0,698.0,0.035912,3.7,34
+P00257,Cotton shirt · Model 022,Apparel,1325.0,896.0,0.323774,4.2,56
+P00258,Training mat · Model 022,Sports,2016.0,1819.0,0.097718,4.0,12
+P00259,Puzzle set · Model 022,Toys,1026.0,857.0,0.164717,3.9,130
+P00260,Desk organizer · Model 022,Office,982.0,946.0,0.03666,4.0,64
+P00261,Car vacuum · Model 022,Automotive,2872.0,2427.0,0.154944,4.2,332
+P00262,Coffee sampler · Model 022,Grocery,413.0,368.0,0.108959,4.4,172
+P00263,Planter set · Model 022,Garden,1262.0,1213.0,0.038827,4.0,641
+P00264,Walking shoes · Model 022,Footwear,3691.0,2961.0,0.197778,2.8,71
+P00265,Wireless earbuds · Model 023,Electronics,4861.0,3780.0,0.222382,3.3,
+P00266,Electric kettle · Model 023,Home & Kitchen,1812.0,1674.0,0.076159,,26
+P00267,Study guide · Model 023,Books,623.0,509.0,0.182986,3.1,32
+P00268,Skin care kit · Model 023,Beauty,734.0,490.0,0.332425,3.5,157
+P00269,Cotton shirt · Model 023,Apparel,708.0,409.0,0.422316,4.4,22
+P00270,Training mat · Model 023,Sports,1461.0,822.0,0.437372,3.5,186
+P00271,Puzzle set · Model 023,Toys,533.0,389.0,0.270169,3.0,551
+P00272,Desk organizer · Model 023,Office,818.0,739.0,0.096577,3.9,458
+P00273,Car vacuum · Model 023,Automotive,1208.0,1126.0,0.067881,4.2,56
+P00274,Coffee sampler · Model 023,Grocery,690.0,543.0,0.213043,3.6,315
+P00275,Planter set · Model 023,Garden,814.0,482.0,0.407862,3.3,98
+P00276,Walking shoes · Model 023,Footwear,1829.0,1183.0,0.353198,4.2,73
+P00277,Wireless earbuds · Model 024,Electronics,2088.0,1625.0,0.221743,3.2,19
+P00278,Electric kettle · Model 024,Home & Kitchen,917.0,559.0,0.390403,4.5,193
+P00279,Study guide · Model 024,Books,738.0,479.0,0.350949,4.6,233
+P00280,Skin care kit · Model 024,Beauty,1430.0,1210.0,0.153846,4.4,36
+P00281,Cotton shirt · Model 024,Apparel,1709.0,1375.0,0.195436,3.8,89
+P00282,Training mat · Model 024,Sports,1889.0,1685.0,0.107994,3.4,113
+P00283,Puzzle set · Model 024,Toys,620.0,465.0,0.25,4.5,323
+P00284,Desk organizer · Model 024,Office,515.0,400.0,0.223301,4.1,227
+P00285,Car vacuum · Model 024,Automotive,2633.0,1866.0,0.291303,,270
+P00286,Coffee sampler · Model 024,Grocery,385.0,295.0,0.233766,3.4,99
+P00287,Planter set · Model 024,Garden,792.0,686.0,0.133838,3.3,34
+P00288,Walking shoes · Model 024,Footwear,2565.0,1795.0,0.300195,3.8,158
+P00289,Wireless earbuds · Model 025,Electronics,2582.0,1356.0,0.474826,4.1,318
+P00290,Electric kettle · Model 025,Home & Kitchen,1067.0,822.0,0.229616,4.1,1470
+P00291,Study guide · Model 025,Books,397.0,377.0,0.050378,4.2,24
+P00292,Skin care kit · Model 025,Beauty,1083.0,974.0,0.100646,4.6,20
+P00293,Cotton shirt · Model 025,Apparel,1362.0,1268.0,0.069016,3.1,449
+P00294,Training mat · Model 025,Sports,666.0,528.0,0.207207,3.7,91
+P00295,Puzzle set · Model 025,Toys,371.0,304.0,0.180593,3.0,51
+P00296,Desk organizer · Model 025,Office,653.0,399.0,0.388974,4.2,19
+P00297,Car vacuum · Model 025,Automotive,2419.0,2030.0,0.16081,3.1,294
+P00298,Coffee sampler · Model 025,Grocery,580.0,518.0,0.106897,3.6,463
+P00299,Planter set · Model 025,Garden,560.0,466.0,0.167857,4.3,595
+P00300,Walking shoes · Model 025,Footwear,1975.0,1858.0,0.059241,4.8,33
+P00301,Wireless earbuds · Model 026,Electronics,4824.0,2822.0,0.415008,4.7,41
+P00302,Electric kettle · Model 026,Home & Kitchen,1281.0,895.0,0.301327,3.1,200
+P00303,Study guide · Model 026,Books,265.0,207.0,0.218868,4.1,59
+P00304,Skin care kit · Model 026,Beauty,834.0,504.0,0.395683,,105
+P00305,Cotton shirt · Model 026,Apparel,1207.0,864.0,0.284176,4.6,52
+P00306,Training mat · Model 026,Sports,2086.0,1415.0,0.321668,4.2,51
+P00307,Puzzle set · Model 026,Toys,514.0,431.0,0.161479,4.2,406
+P00308,Desk organizer · Model 026,Office,560.0,463.0,0.173214,3.8,7
+P00309,Car vacuum · Model 026,Automotive,1858.0,1457.0,0.215823,4.1,105
+P00310,Coffee sampler · Model 026,Grocery,246.0,203.0,0.174797,3.6,72
+P00311,Planter set · Model 026,Garden,1327.0,822.0,0.380558,4.1,41
+P00312,Walking shoes · Model 026,Footwear,2722.0,2420.0,0.110948,4.3,30
+P00313,Wireless earbuds · Model 027,Electronics,3422.0,2316.0,0.323203,3.6,87
+P00314,Electric kettle · Model 027,Home & Kitchen,2316.0,2158.0,0.068221,2.7,5
+P00315,Study guide · Model 027,Books,627.0,551.0,0.121212,3.5,328
+P00316,Skin care kit · Model 027,Beauty,772.0,562.0,0.272021,4.5,249
+P00317,Cotton shirt · Model 027,Apparel,705.0,468.0,0.33617,4.6,140
+P00318,Training mat · Model 027,Sports,1934.0,1657.0,0.143226,4.8,
+P00319,Puzzle set · Model 027,Toys,594.0,573.0,0.035354,4.2,35
+P00320,Desk organizer · Model 027,Office,640.0,493.0,0.229688,4.3,142
+P00321,Car vacuum · Model 027,Automotive,2064.0,1374.0,0.334302,3.0,65
+P00322,Coffee sampler · Model 027,Grocery,409.0,338.0,0.173594,3.4,105
+P00323,Planter set · Model 027,Garden,502.0,417.0,0.169323,,105
+P00324,Walking shoes · Model 027,Footwear,3035.0,2482.0,0.182208,4.3,226
+P00325,Wireless earbuds · Model 028,Electronics,2951.0,2478.0,0.160285,2.8,230
+P00326,Electric kettle · Model 028,Home & Kitchen,2200.0,1955.0,0.111364,4.0,574
+P00327,Study guide · Model 028,Books,306.0,204.0,0.333333,4.3,143
+P00328,Skin care kit · Model 028,Beauty,1202.0,1146.0,0.046589,4.8,292
+P00329,Cotton shirt · Model 028,Apparel,527.0,299.0,0.432638,4.1,35
+P00330,Training mat · Model 028,Sports,897.0,739.0,0.176143,2.9,181
+P00331,Puzzle set · Model 028,Toys,813.0,495.0,0.391144,3.7,33
+P00332,Desk organizer · Model 028,Office,507.0,465.0,0.08284,3.0,6
+P00333,Car vacuum · Model 028,Automotive,2041.0,1845.0,0.096031,4.3,11
+P00334,Coffee sampler · Model 028,Grocery,332.0,199.0,0.400602,4.6,89
+P00335,Planter set · Model 028,Garden,1163.0,799.0,0.312984,4.6,43
+P00336,Walking shoes · Model 028,Footwear,2794.0,1962.0,0.297781,4.1,44
+P00337,Wireless earbuds · Model 029,Electronics,2232.0,1577.0,0.293459,4.5,261
+P00338,Electric kettle · Model 029,Home & Kitchen,1193.0,859.0,0.279966,4.2,142
+P00339,Study guide · Model 029,Books,242.0,234.0,0.033058,3.2,55
+P00340,Skin care kit · Model 029,Beauty,1270.0,812.0,0.36063,3.9,86
+P00341,Cotton shirt · Model 029,Apparel,1203.0,682.0,0.433084,4.7,81
+P00342,Training mat · Model 029,Sports,2056.0,1788.0,0.13035,,136
+P00343,Puzzle set · Model 029,Toys,566.0,438.0,0.226148,2.6,194
+P00344,Desk organizer · Model 029,Office,444.0,354.0,0.202703,4.2,12
+P00345,Car vacuum · Model 029,Automotive,2046.0,1513.0,0.260508,4.1,45
+P00346,Coffee sampler · Model 029,Grocery,387.0,283.0,0.268734,4.1,63
+P00347,Planter set · Model 029,Garden,875.0,846.0,0.033143,4.8,94
+P00348,Walking shoes · Model 029,Footwear,1861.0,1243.0,0.33208,4.5,68
+P00349,Wireless earbuds · Model 030,Electronics,2661.0,2156.0,0.189778,3.7,375
+P00350,Electric kettle · Model 030,Home & Kitchen,2120.0,1527.0,0.279717,3.1,136
+P00351,Study guide · Model 030,Books,501.0,298.0,0.40519,4.6,25
+P00352,Skin care kit · Model 030,Beauty,572.0,363.0,0.365385,4.5,44
+P00353,Cotton shirt · Model 030,Apparel,1434.0,1274.0,0.111576,3.4,130
+P00354,Training mat · Model 030,Sports,1623.0,1333.0,0.178681,4.0,36
+P00355,Puzzle set · Model 030,Toys,941.0,660.0,0.298618,4.0,278
+P00356,Desk organizer · Model 030,Office,974.0,704.0,0.277207,2.8,260
+P00357,Car vacuum · Model 030,Automotive,2836.0,1622.0,0.428068,2.8,103
+P00358,Coffee sampler · Model 030,Grocery,227.0,204.0,0.101322,4.0,222
+P00359,Planter set · Model 030,Garden,1189.0,741.0,0.376787,3.3,71
+P00360,Walking shoes · Model 030,Footwear,3506.0,3130.0,0.107245,3.3,12
+P00361,Wireless earbuds · Model 031,Electronics,4258.0,3223.0,0.243072,,137
+P00362,Electric kettle · Model 031,Home & Kitchen,2032.0,1726.0,0.150591,4.6,448
+P00363,Study guide · Model 031,Books,537.0,328.0,0.389199,4.2,593
+P00364,Skin care kit · Model 031,Beauty,746.0,639.0,0.143432,4.3,234
+P00365,Cotton shirt · Model 031,Apparel,897.0,704.0,0.215162,3.8,34
+P00366,Training mat · Model 031,Sports,1439.0,984.0,0.316192,3.6,12
+P00367,Puzzle set · Model 031,Toys,668.0,450.0,0.326347,4.5,86
+P00368,Desk organizer · Model 031,Office,699.0,493.0,0.294707,3.7,148
+P00369,Car vacuum · Model 031,Automotive,2961.0,2813.0,0.049983,4.2,41
+P00370,Coffee sampler · Model 031,Grocery,589.0,554.0,0.059423,3.6,105
+P00371,Planter set · Model 031,Garden,1090.0,704.0,0.354128,4.5,
+P00372,Walking shoes · Model 031,Footwear,3506.0,2374.0,0.322875,3.5,1768
+P00373,Wireless earbuds · Model 032,Electronics,2848.0,2291.0,0.195576,4.4,82
+P00374,Electric kettle · Model 032,Home & Kitchen,2661.0,1591.0,0.402104,3.5,183
+P00375,Study guide · Model 032,Books,465.0,443.0,0.047312,4.4,12
+P00376,Skin care kit · Model 032,Beauty,928.0,801.0,0.136853,4.1,48
+P00377,Cotton shirt · Model 032,Apparel,1003.0,820.0,0.182453,2.6,25
+P00378,Training mat · Model 032,Sports,1105.0,729.0,0.340271,4.3,69
+P00379,Puzzle set · Model 032,Toys,375.0,247.0,0.341333,3.8,15
+P00380,Desk organizer · Model 032,Office,797.0,500.0,0.372647,,12
+P00381,Car vacuum · Model 032,Automotive,1461.0,826.0,0.434634,4.5,203
+P00382,Coffee sampler · Model 032,Grocery,666.0,457.0,0.313814,3.0,226
+P00383,Planter set · Model 032,Garden,1285.0,1040.0,0.190661,4.0,76
+P00384,Walking shoes · Model 032,Footwear,2702.0,2230.0,0.174685,3.7,178
+P00385,Wireless earbuds · Model 033,Electronics,5633.0,4072.0,0.277117,3.8,111
+P00386,Electric kettle · Model 033,Home & Kitchen,892.0,623.0,0.30157,3.4,102
+P00387,Study guide · Model 033,Books,666.0,617.0,0.073574,3.7,19
+P00388,Skin care kit · Model 033,Beauty,941.0,645.0,0.314559,3.6,91
+P00389,Cotton shirt · Model 033,Apparel,1488.0,1231.0,0.172715,4.2,35
+P00390,Training mat · Model 033,Sports,1296.0,760.0,0.41358,4.0,667
+P00391,Puzzle set · Model 033,Toys,416.0,305.0,0.266827,3.5,180
+P00392,Desk organizer · Model 033,Office,594.0,355.0,0.402357,4.2,6
+P00393,Car vacuum · Model 033,Automotive,1710.0,1157.0,0.323392,3.8,23
+P00394,Coffee sampler · Model 033,Grocery,264.0,169.0,0.359848,4.2,37
+P00395,Planter set · Model 033,Garden,1264.0,1172.0,0.072785,3.2,102
+P00396,Walking shoes · Model 033,Footwear,2981.0,1896.0,0.363972,4.4,42
+P00397,Wireless earbuds · Model 034,Electronics,2208.0,1448.0,0.344203,3.4,135
+P00398,Electric kettle · Model 034,Home & Kitchen,2032.0,1491.0,0.26624,4.5,248
+P00399,Study guide · Model 034,Books,348.0,325.0,0.066092,,47
+P00400,Skin care kit · Model 034,Beauty,618.0,533.0,0.13754,4.2,115
+P00401,Cotton shirt · Model 034,Apparel,1624.0,1135.0,0.301108,4.0,1472
+P00402,Training mat · Model 034,Sports,1628.0,1371.0,0.157862,4.7,22
+P00403,Puzzle set · Model 034,Toys,835.0,480.0,0.42515,3.6,469
+P00404,Desk organizer · Model 034,Office,548.0,438.0,0.20073,3.9,799
+P00405,Car vacuum · Model 034,Automotive,999.0,639.0,0.36036,4.1,107
+P00406,Coffee sampler · Model 034,Grocery,223.0,202.0,0.09417,4.5,411
+P00407,Planter set · Model 034,Garden,499.0,342.0,0.314629,4.3,195
+P00408,Walking shoes · Model 034,Footwear,3654.0,3106.0,0.149973,4.3,151
+P00409,Wireless earbuds · Model 035,Electronics,2330.0,1183.0,0.492275,3.7,86
+P00410,Electric kettle · Model 035,Home & Kitchen,2505.0,1806.0,0.279042,4.3,130
+P00411,Study guide · Model 035,Books,515.0,382.0,0.258252,4.0,410
+P00412,Skin care kit · Model 035,Beauty,913.0,555.0,0.392114,3.5,36
+P00413,Cotton shirt · Model 035,Apparel,1099.0,1032.0,0.060965,4.1,31
+P00414,Training mat · Model 035,Sports,1865.0,1564.0,0.161394,4.1,70
+P00415,Puzzle set · Model 035,Toys,1009.0,947.0,0.061447,3.8,80
+P00416,Desk organizer · Model 035,Office,799.0,747.0,0.065081,3.1,30
+P00417,Car vacuum · Model 035,Automotive,2360.0,1873.0,0.206356,3.9,87
+P00418,Coffee sampler · Model 035,Grocery,564.0,475.0,0.157801,,56
+P00419,Planter set · Model 035,Garden,577.0,506.0,0.12305,4.2,90
+P00420,Walking shoes · Model 035,Footwear,3246.0,3084.0,0.049908,4.5,294
+P00421,Wireless earbuds · Model 036,Electronics,5609.0,3955.0,0.294883,3.8,135
+P00422,Electric kettle · Model 036,Home & Kitchen,1557.0,1020.0,0.344894,4.4,222
+P00423,Study guide · Model 036,Books,496.0,370.0,0.254032,3.8,128
+P00424,Skin care kit · Model 036,Beauty,988.0,810.0,0.180162,3.9,
+P00425,Cotton shirt · Model 036,Apparel,1357.0,1183.0,0.128224,4.4,686
+P00426,Training mat · Model 036,Sports,1346.0,1076.0,0.200594,4.0,95
+P00427,Puzzle set · Model 036,Toys,664.0,453.0,0.317771,4.1,110
+P00428,Desk organizer · Model 036,Office,426.0,388.0,0.089202,4.2,22
+P00429,Car vacuum · Model 036,Automotive,1690.0,1200.0,0.289941,3.2,136
+P00430,Coffee sampler · Model 036,Grocery,643.0,616.0,0.041991,3.0,285
+P00431,Planter set · Model 036,Garden,981.0,622.0,0.365953,4.3,11
+P00432,Walking shoes · Model 036,Footwear,1680.0,1277.0,0.239881,3.9,33
+P00433,Wireless earbuds · Model 037,Electronics,2957.0,2241.0,0.242137,4.2,262
+P00434,Electric kettle · Model 037,Home & Kitchen,1111.0,706.0,0.364536,4.3,111
+P00435,Study guide · Model 037,Books,254.0,187.0,0.26378,4.6,368
+P00436,Skin care kit · Model 037,Beauty,1357.0,969.0,0.285925,3.8,55
+P00437,Cotton shirt · Model 037,Apparel,1522.0,1309.0,0.139947,,115
+P00438,Training mat · Model 037,Sports,2022.0,1763.0,0.128091,2.8,14
+P00439,Puzzle set · Model 037,Toys,1005.0,834.0,0.170149,4.3,200
+P00440,Desk organizer · Model 037,Office,886.0,811.0,0.08465,4.1,41
+P00441,Car vacuum · Model 037,Automotive,1762.0,1551.0,0.11975,4.5,11
+P00442,Coffee sampler · Model 037,Grocery,546.0,415.0,0.239927,4.6,156
+P00443,Planter set · Model 037,Garden,492.0,401.0,0.184959,3.6,9
+P00444,Walking shoes · Model 037,Footwear,1916.0,1245.0,0.350209,3.4,50
+P00445,Wireless earbuds · Model 038,Electronics,3827.0,2759.0,0.27907,4.4,450
+P00446,Electric kettle · Model 038,Home & Kitchen,1989.0,1470.0,0.260935,3.9,68
+P00447,Study guide · Model 038,Books,349.0,334.0,0.04298,4.4,75
+P00448,Skin care kit · Model 038,Beauty,628.0,451.0,0.281847,4.4,37
+P00449,Cotton shirt · Model 038,Apparel,1086.0,719.0,0.337937,3.2,41
+P00450,Training mat · Model 038,Sports,1309.0,1080.0,0.174943,4.4,79
+P00451,Puzzle set · Model 038,Toys,809.0,543.0,0.328801,4.4,12
+P00452,Desk organizer · Model 038,Office,395.0,293.0,0.258228,4.3,1291
+P00453,Car vacuum · Model 038,Automotive,954.0,637.0,0.332285,2.9,283
+P00454,Coffee sampler · Model 038,Grocery,523.0,312.0,0.403442,3.2,22
+P00455,Planter set · Model 038,Garden,866.0,491.0,0.433025,4.3,2
+P00456,Walking shoes · Model 038,Footwear,2518.0,2095.0,0.16799,,25
+P00457,Wireless earbuds · Model 039,Electronics,4757.0,3073.0,0.354005,4.6,21
+P00458,Electric kettle · Model 039,Home & Kitchen,2617.0,2486.0,0.050057,4.2,5
+P00459,Study guide · Model 039,Books,693.0,468.0,0.324675,4.3,26
+P00460,Skin care kit · Model 039,Beauty,1134.0,790.0,0.303351,3.9,89
+P00461,Cotton shirt · Model 039,Apparel,1493.0,1029.0,0.310784,3.7,872
+P00462,Training mat · Model 039,Sports,1599.0,1300.0,0.186992,4.6,50
+P00463,Puzzle set · Model 039,Toys,832.0,718.0,0.137019,4.9,155
+P00464,Desk organizer · Model 039,Office,568.0,530.0,0.066901,4.6,1056
+P00465,Car vacuum · Model 039,Automotive,2325.0,1875.0,0.193548,3.1,158
+P00466,Coffee sampler · Model 039,Grocery,244.0,224.0,0.081967,2.9,235
+P00467,Planter set · Model 039,Garden,1292.0,1102.0,0.147059,3.8,269
+P00468,Walking shoes · Model 039,Footwear,1474.0,1338.0,0.092266,3.2,384
+P00469,Wireless earbuds · Model 040,Electronics,4499.0,2634.0,0.414537,4.8,16
+P00470,Electric kettle · Model 040,Home & Kitchen,1956.0,1793.0,0.083333,4.0,708
+P00471,Study guide · Model 040,Books,286.0,250.0,0.125874,4.6,127
+P00472,Skin care kit · Model 040,Beauty,644.0,584.0,0.093168,3.7,885
+P00473,Cotton shirt · Model 040,Apparel,1017.0,900.0,0.115044,3.7,134
+P00474,Training mat · Model 040,Sports,1717.0,1080.0,0.370996,3.5,43
+P00475,Puzzle set · Model 040,Toys,727.0,686.0,0.056396,,140
+P00476,Desk organizer · Model 040,Office,593.0,559.0,0.057336,4.5,488
+P00477,Car vacuum · Model 040,Automotive,1056.0,1002.0,0.051136,4.2,
+P00478,Coffee sampler · Model 040,Grocery,655.0,411.0,0.372519,4.4,80
+P00479,Planter set · Model 040,Garden,877.0,584.0,0.334094,4.0,109
+P00480,Walking shoes · Model 040,Footwear,2654.0,1707.0,0.35682,4.7,116
+P00481,Wireless earbuds · Model 041,Electronics,2862.0,1936.0,0.32355,4.4,13
+P00482,Electric kettle · Model 041,Home & Kitchen,1475.0,1012.0,0.313898,3.9,21
+P00483,Study guide · Model 041,Books,397.0,373.0,0.060453,4.7,18
+P00484,Skin care kit · Model 041,Beauty,1116.0,806.0,0.277778,3.7,13
+P00485,Cotton shirt · Model 041,Apparel,1021.0,833.0,0.184133,3.5,37
+P00486,Training mat · Model 041,Sports,1113.0,930.0,0.16442,3.7,123
+P00487,Puzzle set · Model 041,Toys,493.0,430.0,0.127789,4.3,62
+P00488,Desk organizer · Model 041,Office,488.0,414.0,0.151639,4.2,9
+P00489,Car vacuum · Model 041,Automotive,1817.0,1121.0,0.383049,4.0,53
+P00490,Coffee sampler · Model 041,Grocery,561.0,544.0,0.030303,4.4,680
+P00491,Planter set · Model 041,Garden,1059.0,844.0,0.203022,3.3,72
+P00492,Walking shoes · Model 041,Footwear,3429.0,2307.0,0.327209,4.3,267
+P00493,Wireless earbuds · Model 042,Electronics,5278.0,2696.0,0.4892,4.1,239
+P00494,Electric kettle · Model 042,Home & Kitchen,1232.0,1104.0,0.103896,,756
+P00495,Study guide · Model 042,Books,611.0,469.0,0.232406,3.4,819
+P00496,Skin care kit · Model 042,Beauty,1366.0,807.0,0.409224,3.3,43
+P00497,Cotton shirt · Model 042,Apparel,569.0,364.0,0.360281,3.4,130
+P00498,Training mat · Model 042,Sports,961.0,757.0,0.212279,3.9,424
+P00499,Puzzle set · Model 042,Toys,585.0,474.0,0.189744,3.6,32
+P00500,Desk organizer · Model 042,Office,382.0,219.0,0.426702,3.9,202
+P00501,Car vacuum · Model 042,Automotive,1073.0,770.0,0.282386,4.8,416
+P00502,Coffee sampler · Model 042,Grocery,716.0,420.0,0.413408,4.2,52
+P00503,Planter set · Model 042,Garden,1046.0,589.0,0.436902,4.2,265
+P00504,Walking shoes · Model 042,Footwear,3204.0,2919.0,0.088951,4.3,140
+P00505,Wireless earbuds · Model 043,Electronics,4069.0,2959.0,0.272794,3.9,42
+P00506,Electric kettle · Model 043,Home & Kitchen,1164.0,748.0,0.357388,4.6,25
+P00507,Study guide · Model 043,Books,434.0,269.0,0.380184,2.8,333
+P00508,Skin care kit · Model 043,Beauty,1095.0,868.0,0.207306,3.9,151
+P00509,Cotton shirt · Model 043,Apparel,787.0,494.0,0.3723,3.0,462
+P00510,Training mat · Model 043,Sports,989.0,746.0,0.245703,4.1,16
+P00511,Puzzle set · Model 043,Toys,1073.0,776.0,0.276794,3.6,108
+P00512,Desk organizer · Model 043,Office,817.0,588.0,0.280294,4.2,26
+P00513,Car vacuum · Model 043,Automotive,1116.0,924.0,0.172043,,63
+P00514,Coffee sampler · Model 043,Grocery,421.0,273.0,0.351544,3.9,823
+P00515,Planter set · Model 043,Garden,460.0,381.0,0.171739,3.5,10
+P00516,Walking shoes · Model 043,Footwear,3587.0,3466.0,0.033733,3.7,184
+P00517,Wireless earbuds · Model 044,Electronics,5357.0,3898.0,0.272354,4.9,281
+P00518,Electric kettle · Model 044,Home & Kitchen,1099.0,855.0,0.22202,3.6,3
+P00519,Study guide · Model 044,Books,263.0,164.0,0.376426,3.7,182
+P00520,Skin care kit · Model 044,Beauty,1034.0,663.0,0.358801,3.4,117
+P00521,Cotton shirt · Model 044,Apparel,772.0,484.0,0.373057,4.5,607
+P00522,Training mat · Model 044,Sports,1873.0,1553.0,0.170849,4.5,4
+P00523,Puzzle set · Model 044,Toys,1046.0,588.0,0.437859,4.8,276
+P00524,Desk organizer · Model 044,Office,729.0,471.0,0.353909,2.9,205
+P00525,Car vacuum · Model 044,Automotive,2549.0,2425.0,0.048647,4.6,156
+P00526,Coffee sampler · Model 044,Grocery,257.0,235.0,0.085603,4.2,129
+P00527,Planter set · Model 044,Garden,746.0,421.0,0.435657,3.9,199
+P00528,Walking shoes · Model 044,Footwear,1754.0,1544.0,0.119726,4.1,79
+P00529,Wireless earbuds · Model 045,Electronics,2772.0,1330.0,0.520202,3.4,157
+P00530,Electric kettle · Model 045,Home & Kitchen,853.0,502.0,0.411489,4.2,
+P00531,Study guide · Model 045,Books,336.0,254.0,0.244048,3.8,20
+P00532,Skin care kit · Model 045,Beauty,1139.0,845.0,0.258121,,46
+P00533,Cotton shirt · Model 045,Apparel,1607.0,1450.0,0.097698,4.6,93
+P00534,Training mat · Model 045,Sports,1249.0,802.0,0.357886,3.9,461
+P00535,Puzzle set · Model 045,Toys,780.0,509.0,0.347436,3.9,25
+P00536,Desk organizer · Model 045,Office,557.0,426.0,0.235189,4.6,2727
+P00537,Car vacuum · Model 045,Automotive,1122.0,717.0,0.360963,4.4,119
+P00538,Coffee sampler · Model 045,Grocery,308.0,240.0,0.220779,3.0,7
+P00539,Planter set · Model 045,Garden,1230.0,1092.0,0.112195,4.2,73
+P00540,Walking shoes · Model 045,Footwear,2458.0,1984.0,0.19284,4.0,301
+P00541,Wireless earbuds · Model 046,Electronics,4866.0,3669.0,0.245993,4.3,239
+P00542,Electric kettle · Model 046,Home & Kitchen,1998.0,1767.0,0.115616,3.3,280
+P00543,Study guide · Model 046,Books,440.0,315.0,0.284091,4.2,103
+P00544,Skin care kit · Model 046,Beauty,447.0,283.0,0.36689,3.5,120
+P00545,Cotton shirt · Model 046,Apparel,1506.0,958.0,0.363878,3.0,174
+P00546,Training mat · Model 046,Sports,2097.0,1328.0,0.366714,3.6,589
+P00547,Puzzle set · Model 046,Toys,913.0,532.0,0.417306,3.9,45
+P00548,Desk organizer · Model 046,Office,745.0,479.0,0.357047,3.8,72
+P00549,Car vacuum · Model 046,Automotive,1043.0,743.0,0.287632,3.3,469
+P00550,Coffee sampler · Model 046,Grocery,529.0,359.0,0.321361,3.2,48
+P00551,Planter set · Model 046,Garden,622.0,602.0,0.032154,,233
+P00552,Walking shoes · Model 046,Footwear,2731.0,2100.0,0.231051,4.8,8
+P00553,Wireless earbuds · Model 047,Electronics,5694.0,3024.0,0.468915,3.3,448
+P00554,Electric kettle · Model 047,Home & Kitchen,1846.0,1633.0,0.115385,3.7,41
+P00555,Study guide · Model 047,Books,270.0,238.0,0.118519,4.1,126
+P00556,Skin care kit · Model 047,Beauty,1358.0,1055.0,0.223122,4.5,136
+P00557,Cotton shirt · Model 047,Apparel,1084.0,611.0,0.436347,3.1,41
+P00558,Training mat · Model 047,Sports,1530.0,980.0,0.359477,3.4,408
+P00559,Puzzle set · Model 047,Toys,345.0,311.0,0.098551,4.4,308
+P00560,Desk organizer · Model 047,Office,714.0,648.0,0.092437,4.1,47
+P00561,Car vacuum · Model 047,Automotive,1542.0,916.0,0.405966,3.7,93
+P00562,Coffee sampler · Model 047,Grocery,514.0,294.0,0.428016,4.0,20
+P00563,Planter set · Model 047,Garden,832.0,677.0,0.186298,4.1,84
+P00564,Walking shoes · Model 047,Footwear,2755.0,1881.0,0.317241,3.9,29
+P00565,Wireless earbuds · Model 048,Electronics,4611.0,3771.0,0.182173,4.1,210
+P00566,Electric kettle · Model 048,Home & Kitchen,1958.0,1106.0,0.435138,3.5,118
+P00567,Study guide · Model 048,Books,735.0,617.0,0.160544,4.0,39
+P00568,Skin care kit · Model 048,Beauty,612.0,375.0,0.387255,3.6,92
+P00569,Cotton shirt · Model 048,Apparel,1281.0,1091.0,0.148322,3.0,53
+P00570,Training mat · Model 048,Sports,1352.0,858.0,0.365385,,50
+P00571,Puzzle set · Model 048,Toys,394.0,317.0,0.195431,3.9,89
+P00572,Desk organizer · Model 048,Office,548.0,519.0,0.05292,3.7,240
+P00573,Car vacuum · Model 048,Automotive,2308.0,1774.0,0.231369,3.3,188
+P00574,Coffee sampler · Model 048,Grocery,482.0,406.0,0.157676,3.7,48
+P00575,Planter set · Model 048,Garden,846.0,584.0,0.309693,4.2,192
+P00576,Walking shoes · Model 048,Footwear,2231.0,1265.0,0.43299,3.4,672
+P00577,Wireless earbuds · Model 049,Electronics,5360.0,2680.0,0.5,4.6,65
+P00578,Electric kettle · Model 049,Home & Kitchen,1624.0,1342.0,0.173645,3.8,64
+P00579,Study guide · Model 049,Books,531.0,412.0,0.224105,4.1,239
+P00580,Skin care kit · Model 049,Beauty,736.0,560.0,0.23913,2.7,17
+P00581,Cotton shirt · Model 049,Apparel,1180.0,711.0,0.397458,3.2,221
+P00582,Training mat · Model 049,Sports,907.0,711.0,0.216097,3.7,696
+P00583,Puzzle set · Model 049,Toys,637.0,549.0,0.138148,4.0,
+P00584,Desk organizer · Model 049,Office,942.0,831.0,0.117834,3.9,171
+P00585,Car vacuum · Model 049,Automotive,1581.0,1144.0,0.276407,4.2,13
+P00586,Coffee sampler · Model 049,Grocery,491.0,425.0,0.13442,4.2,45
+P00587,Planter set · Model 049,Garden,1150.0,670.0,0.417391,4.0,48
+P00588,Walking shoes · Model 049,Footwear,1916.0,1151.0,0.399269,3.5,217
+P00589,Wireless earbuds · Model 050,Electronics,3980.0,1822.0,0.542211,,197
+P00590,Electric kettle · Model 050,Home & Kitchen,1560.0,1235.0,0.208333,3.7,450
+P00591,Study guide · Model 050,Books,443.0,417.0,0.058691,3.5,53
+P00592,Skin care kit · Model 050,Beauty,1165.0,745.0,0.360515,3.3,21
+P00593,Cotton shirt · Model 050,Apparel,607.0,570.0,0.060956,4.0,148
+P00594,Training mat · Model 050,Sports,827.0,707.0,0.145103,3.2,68
+P00595,Puzzle set · Model 050,Toys,702.0,448.0,0.361823,4.5,500
+P00596,Desk organizer · Model 050,Office,912.0,809.0,0.112939,3.8,145
+P00597,Car vacuum · Model 050,Automotive,2368.0,1436.0,0.393581,4.6,266
+P00598,Coffee sampler · Model 050,Grocery,718.0,535.0,0.254875,3.5,299
+P00599,Planter set · Model 050,Garden,715.0,658.0,0.07972,3.0,35
+P00600,Walking shoes · Model 050,Footwear,3147.0,2159.0,0.31395,4.1,39
+P00601,Wireless earbuds · Model 051,Electronics,3350.0,2644.0,0.210746,4.3,41
+P00602,Electric kettle · Model 051,Home & Kitchen,2033.0,1684.0,0.171667,3.7,471
+P00603,Study guide · Model 051,Books,677.0,475.0,0.298375,3.7,59
+P00604,Skin care kit · Model 051,Beauty,733.0,519.0,0.291951,4.2,23
+P00605,Cotton shirt · Model 051,Apparel,1205.0,703.0,0.416598,4.2,62
+P00606,Training mat · Model 051,Sports,1172.0,986.0,0.158703,2.9,83
+P00607,Puzzle set · Model 051,Toys,904.0,667.0,0.262168,4.2,58
+P00608,Desk organizer · Model 051,Office,913.0,723.0,0.208105,,36
+P00609,Car vacuum · Model 051,Automotive,1498.0,1356.0,0.094793,4.3,192
+P00610,Coffee sampler · Model 051,Grocery,222.0,214.0,0.036036,4.0,58
+P00611,Planter set · Model 051,Garden,463.0,264.0,0.429806,4.3,167
+P00612,Walking shoes · Model 051,Footwear,1323.0,1057.0,0.201058,3.1,32
+P00613,Wireless earbuds · Model 052,Electronics,5009.0,3276.0,0.345977,4.5,82
+P00614,Electric kettle · Model 052,Home & Kitchen,877.0,499.0,0.431015,2.9,9
+P00615,Study guide · Model 052,Books,655.0,548.0,0.163359,3.2,127
+P00616,Skin care kit · Model 052,Beauty,883.0,593.0,0.328426,3.5,244
+P00617,Cotton shirt · Model 052,Apparel,1352.0,1230.0,0.090237,2.7,100
+P00618,Training mat · Model 052,Sports,2141.0,1310.0,0.388136,4.2,194
+P00619,Puzzle set · Model 052,Toys,1007.0,707.0,0.297915,3.1,173
+P00620,Desk organizer · Model 052,Office,495.0,333.0,0.327273,3.4,70
+P00621,Car vacuum · Model 052,Automotive,2643.0,1834.0,0.306092,4.0,203
+P00622,Coffee sampler · Model 052,Grocery,335.0,238.0,0.289552,4.8,819
+P00623,Planter set · Model 052,Garden,829.0,660.0,0.20386,4.2,969
+P00624,Walking shoes · Model 052,Footwear,1353.0,823.0,0.391722,4.4,22
+P00625,Wireless earbuds · Model 053,Electronics,3879.0,2453.0,0.367621,3.8,40
+P00626,Electric kettle · Model 053,Home & Kitchen,1656.0,959.0,0.420894,3.5,35
+P00627,Study guide · Model 053,Books,608.0,381.0,0.373355,,154
+P00628,Skin care kit · Model 053,Beauty,896.0,714.0,0.203125,4.1,28
+P00629,Cotton shirt · Model 053,Apparel,1460.0,1330.0,0.089041,3.9,153
+P00630,Training mat · Model 053,Sports,2107.0,1740.0,0.174181,3.4,114
+P00631,Puzzle set · Model 053,Toys,636.0,470.0,0.261006,3.6,51
+P00632,Desk organizer · Model 053,Office,547.0,428.0,0.21755,3.4,172
+P00633,Car vacuum · Model 053,Automotive,2782.0,2036.0,0.268152,3.0,182
+P00634,Coffee sampler · Model 053,Grocery,469.0,429.0,0.085288,4.6,23
+P00635,Planter set · Model 053,Garden,760.0,491.0,0.353947,4.6,86
+P00636,Walking shoes · Model 053,Footwear,1861.0,1239.0,0.334229,2.9,
+P00637,Wireless earbuds · Model 054,Electronics,1924.0,1039.0,0.459979,4.0,22
+P00638,Electric kettle · Model 054,Home & Kitchen,1019.0,732.0,0.281649,4.6,72
+P00639,Study guide · Model 054,Books,750.0,431.0,0.425333,3.3,15
+P00640,Skin care kit · Model 054,Beauty,1137.0,893.0,0.2146,3.3,79
+P00641,Cotton shirt · Model 054,Apparel,733.0,489.0,0.332879,3.0,537
+P00642,Training mat · Model 054,Sports,1623.0,1572.0,0.031423,4.3,29
+P00643,Puzzle set · Model 054,Toys,524.0,441.0,0.158397,4.4,72
+P00644,Desk organizer · Model 054,Office,787.0,755.0,0.040661,4.2,8
+P00645,Car vacuum · Model 054,Automotive,2217.0,1521.0,0.313938,5.0,105
+P00646,Coffee sampler · Model 054,Grocery,221.0,212.0,0.040724,,189
+P00647,Planter set · Model 054,Garden,1077.0,892.0,0.171773,3.5,52
+P00648,Walking shoes · Model 054,Footwear,3140.0,2962.0,0.056688,4.2,77
+P00649,Wireless earbuds · Model 055,Electronics,4647.0,3035.0,0.34689,3.8,95
+P00650,Electric kettle · Model 055,Home & Kitchen,2428.0,1426.0,0.412685,3.5,19
+P00651,Study guide · Model 055,Books,257.0,194.0,0.245136,4.0,96
+P00652,Skin care kit · Model 055,Beauty,662.0,604.0,0.087613,4.6,46
+P00653,Cotton shirt · Model 055,Apparel,1121.0,1046.0,0.066905,3.9,20
+P00654,Training mat · Model 055,Sports,853.0,711.0,0.166471,3.5,59
+P00655,Puzzle set · Model 055,Toys,649.0,541.0,0.16641,3.3,33
+P00656,Desk organizer · Model 055,Office,586.0,449.0,0.233788,3.3,51
+P00657,Car vacuum · Model 055,Automotive,2949.0,2743.0,0.069854,4.0,28
+P00658,Coffee sampler · Model 055,Grocery,296.0,198.0,0.331081,2.7,49
+P00659,Planter set · Model 055,Garden,601.0,534.0,0.111481,3.2,553
+P00660,Walking shoes · Model 055,Footwear,2520.0,1628.0,0.353968,4.0,38
+P00661,Wireless earbuds · Model 056,Electronics,5721.0,3131.0,0.452718,3.8,121
+P00662,Electric kettle · Model 056,Home & Kitchen,1093.0,850.0,0.222324,4.3,112
+P00663,Study guide · Model 056,Books,403.0,329.0,0.183623,4.4,29
+P00664,Skin care kit · Model 056,Beauty,806.0,666.0,0.173697,3.6,44
+P00665,Cotton shirt · Model 056,Apparel,609.0,372.0,0.389163,,93
+P00666,Training mat · Model 056,Sports,808.0,696.0,0.138614,4.6,130
+P00667,Puzzle set · Model 056,Toys,596.0,561.0,0.058725,3.9,158
+P00668,Desk organizer · Model 056,Office,340.0,243.0,0.285294,3.3,62
+P00669,Car vacuum · Model 056,Automotive,2751.0,2354.0,0.144311,4.7,259
+P00670,Coffee sampler · Model 056,Grocery,556.0,327.0,0.411871,3.5,1344
+P00671,Planter set · Model 056,Garden,553.0,435.0,0.213382,3.5,31
+P00672,Walking shoes · Model 056,Footwear,3285.0,3031.0,0.077321,2.9,77
+P00673,Wireless earbuds · Model 057,Electronics,2763.0,2110.0,0.236337,4.5,165
+P00674,Electric kettle · Model 057,Home & Kitchen,2123.0,1214.0,0.428168,4.3,635
+P00675,Study guide · Model 057,Books,586.0,451.0,0.230375,3.9,32
+P00676,Skin care kit · Model 057,Beauty,1125.0,755.0,0.328889,3.2,115
+P00677,Cotton shirt · Model 057,Apparel,538.0,462.0,0.141264,4.3,30
+P00678,Training mat · Model 057,Sports,1744.0,1654.0,0.051606,4.5,95
+P00679,Puzzle set · Model 057,Toys,727.0,457.0,0.371389,4.2,72
+P00680,Desk organizer · Model 057,Office,540.0,334.0,0.381481,4.5,316
+P00681,Car vacuum · Model 057,Automotive,2675.0,1965.0,0.265421,3.4,352
+P00682,Coffee sampler · Model 057,Grocery,353.0,306.0,0.133144,4.0,2
+P00683,Planter set · Model 057,Garden,687.0,598.0,0.129549,3.5,76
+P00684,Walking shoes · Model 057,Footwear,2278.0,1528.0,0.329236,,21
+P00685,Wireless earbuds · Model 058,Electronics,2407.0,1451.0,0.397175,4.3,256
+P00686,Electric kettle · Model 058,Home & Kitchen,2667.0,1977.0,0.258718,3.0,138
+P00687,Study guide · Model 058,Books,733.0,622.0,0.151432,4.4,143
+P00688,Skin care kit · Model 058,Beauty,870.0,736.0,0.154023,4.1,212
+P00689,Cotton shirt · Model 058,Apparel,1147.0,715.0,0.376635,3.8,
+P00690,Training mat · Model 058,Sports,1184.0,1030.0,0.130068,3.6,185
+P00691,Puzzle set · Model 058,Toys,1070.0,607.0,0.43271,4.5,42
+P00692,Desk organizer · Model 058,Office,736.0,562.0,0.236413,3.8,80
+P00693,Car vacuum · Model 058,Automotive,1540.0,967.0,0.372078,3.1,26
+P00694,Coffee sampler · Model 058,Grocery,349.0,332.0,0.048711,4.0,59
+P00695,Planter set · Model 058,Garden,1182.0,1053.0,0.109137,3.7,488
+P00696,Walking shoes · Model 058,Footwear,3181.0,1811.0,0.430682,3.2,544
+P00697,Wireless earbuds · Model 059,Electronics,5593.0,4119.0,0.263544,3.8,89
+P00698,Electric kettle · Model 059,Home & Kitchen,910.0,624.0,0.314286,4.4,108
+P00699,Study guide · Model 059,Books,350.0,282.0,0.194286,4.2,14
+P00700,Skin care kit · Model 059,Beauty,728.0,484.0,0.335165,3.5,164
+P00701,Cotton shirt · Model 059,Apparel,901.0,694.0,0.229745,4.1,17
+P00702,Training mat · Model 059,Sports,1539.0,1460.0,0.051332,3.8,533
+P00703,Puzzle set · Model 059,Toys,866.0,487.0,0.437644,,168
+P00704,Desk organizer · Model 059,Office,716.0,656.0,0.083799,4.0,244
+P00705,Car vacuum · Model 059,Automotive,2701.0,1570.0,0.418734,2.8,39
+P00706,Coffee sampler · Model 059,Grocery,413.0,234.0,0.433414,2.8,25
+P00707,Planter set · Model 059,Garden,618.0,425.0,0.312298,4.3,45
+P00708,Walking shoes · Model 059,Footwear,1297.0,796.0,0.386276,3.5,76
+P00709,Wireless earbuds · Model 060,Electronics,4754.0,2686.0,0.435002,4.0,118
+P00710,Electric kettle · Model 060,Home & Kitchen,2225.0,1977.0,0.111461,3.5,101
+P00711,Study guide · Model 060,Books,449.0,434.0,0.033408,3.4,60
+P00712,Skin care kit · Model 060,Beauty,653.0,561.0,0.140888,4.9,27
+P00713,Cotton shirt · Model 060,Apparel,748.0,550.0,0.264706,4.1,107
+P00714,Training mat · Model 060,Sports,1949.0,1327.0,0.319138,4.1,219
+P00715,Puzzle set · Model 060,Toys,1008.0,596.0,0.40873,3.3,49
+P00716,Desk organizer · Model 060,Office,398.0,288.0,0.276382,4.3,34
+P00717,Car vacuum · Model 060,Automotive,2645.0,1520.0,0.425331,3.0,404
+P00718,Coffee sampler · Model 060,Grocery,319.0,308.0,0.034483,4.2,201
+P00719,Planter set · Model 060,Garden,851.0,492.0,0.421857,4.8,310
+P00720,Walking shoes · Model 060,Footwear,2840.0,1933.0,0.319366,4.1,83
+P00721,Wireless earbuds · Model 061,Electronics,2980.0,2226.0,0.25302,4.6,71
+P00722,Electric kettle · Model 061,Home & Kitchen,1122.0,900.0,0.197861,,156
+P00723,Study guide · Model 061,Books,467.0,291.0,0.376874,3.0,153
+P00724,Skin care kit · Model 061,Beauty,573.0,351.0,0.387435,4.4,116
+P00725,Cotton shirt · Model 061,Apparel,1397.0,1292.0,0.075161,4.3,86
+P00726,Training mat · Model 061,Sports,1384.0,1134.0,0.180636,3.9,142
+P00727,Puzzle set · Model 061,Toys,355.0,219.0,0.383099,4.4,145
+P00728,Desk organizer · Model 061,Office,357.0,257.0,0.280112,3.5,363
+P00729,Car vacuum · Model 061,Automotive,1822.0,1571.0,0.137761,3.0,89
+P00730,Coffee sampler · Model 061,Grocery,259.0,147.0,0.432432,4.0,772
+P00731,Planter set · Model 061,Garden,650.0,480.0,0.261538,4.1,48
+P00732,Walking shoes · Model 061,Footwear,1279.0,1185.0,0.073495,3.8,13
+P00733,Wireless earbuds · Model 062,Electronics,4550.0,3483.0,0.234505,4.4,88
+P00734,Electric kettle · Model 062,Home & Kitchen,2295.0,1523.0,0.336383,3.7,436
+P00735,Study guide · Model 062,Books,500.0,442.0,0.116,3.3,78
+P00736,Skin care kit · Model 062,Beauty,1383.0,1211.0,0.124367,4.2,171
+P00737,Cotton shirt · Model 062,Apparel,1431.0,1327.0,0.072676,4.6,385
+P00738,Training mat · Model 062,Sports,2081.0,1170.0,0.43777,4.7,123
+P00739,Puzzle set · Model 062,Toys,985.0,915.0,0.071066,4.3,34
+P00740,Desk organizer · Model 062,Office,383.0,257.0,0.328982,4.6,23
+P00741,Car vacuum · Model 062,Automotive,1580.0,1261.0,0.201899,,187
+P00742,Coffee sampler · Model 062,Grocery,482.0,424.0,0.120332,3.4,
+P00743,Planter set · Model 062,Garden,574.0,348.0,0.393728,4.1,606
+P00744,Walking shoes · Model 062,Footwear,3413.0,3012.0,0.117492,3.5,37
+P00745,Wireless earbuds · Model 063,Electronics,3802.0,1859.0,0.511047,3.3,237
+P00746,Electric kettle · Model 063,Home & Kitchen,849.0,569.0,0.3298,3.3,36
+P00747,Study guide · Model 063,Books,242.0,144.0,0.404959,4.1,763
+P00748,Skin care kit · Model 063,Beauty,691.0,444.0,0.357453,3.9,124
+P00749,Cotton shirt · Model 063,Apparel,1228.0,953.0,0.223941,4.4,304
+P00750,Training mat · Model 063,Sports,1858.0,1233.0,0.336383,3.8,77
+P00751,Puzzle set · Model 063,Toys,598.0,540.0,0.09699,4.2,76
+P00752,Desk organizer · Model 063,Office,354.0,315.0,0.110169,3.9,37
+P00753,Car vacuum · Model 063,Automotive,1784.0,1696.0,0.049327,3.1,73
+P00754,Coffee sampler · Model 063,Grocery,671.0,565.0,0.157973,4.3,160
+P00755,Planter set · Model 063,Garden,1344.0,894.0,0.334821,3.8,365
+P00756,Walking shoes · Model 063,Footwear,1434.0,1031.0,0.281032,4.2,101
+P00757,Wireless earbuds · Model 064,Electronics,1958.0,962.0,0.508682,4.2,5
+P00758,Electric kettle · Model 064,Home & Kitchen,2295.0,2217.0,0.033987,4.2,65
+P00759,Study guide · Model 064,Books,428.0,301.0,0.296729,3.7,176
+P00760,Skin care kit · Model 064,Beauty,1151.0,1066.0,0.073849,,602
+P00761,Cotton shirt · Model 064,Apparel,1176.0,772.0,0.343537,4.3,409
+P00762,Training mat · Model 064,Sports,1143.0,955.0,0.164479,2.8,50
+P00763,Puzzle set · Model 064,Toys,446.0,281.0,0.369955,4.9,1205
+P00764,Desk organizer · Model 064,Office,308.0,261.0,0.152597,3.9,147
+P00765,Car vacuum · Model 064,Automotive,2702.0,2134.0,0.210215,4.0,9
+P00766,Coffee sampler · Model 064,Grocery,369.0,333.0,0.097561,4.1,290
+P00767,Planter set · Model 064,Garden,531.0,301.0,0.433145,3.9,55
+P00768,Walking shoes · Model 064,Footwear,3759.0,2162.0,0.424847,3.2,4
+P00769,Wireless earbuds · Model 065,Electronics,3586.0,2735.0,0.237312,4.3,60
+P00770,Electric kettle · Model 065,Home & Kitchen,2085.0,1545.0,0.258993,4.2,123
+P00771,Study guide · Model 065,Books,391.0,374.0,0.043478,3.3,209
+P00772,Skin care kit · Model 065,Beauty,563.0,386.0,0.314387,4.8,64
+P00773,Cotton shirt · Model 065,Apparel,1223.0,994.0,0.187244,3.9,186
+P00774,Training mat · Model 065,Sports,1538.0,981.0,0.362159,3.9,13
+P00775,Puzzle set · Model 065,Toys,753.0,705.0,0.063745,4.5,71
+P00776,Desk organizer · Model 065,Office,741.0,428.0,0.422402,4.2,60
+P00777,Car vacuum · Model 065,Automotive,1520.0,1433.0,0.057237,3.5,51
+P00778,Coffee sampler · Model 065,Grocery,568.0,487.0,0.142606,4.5,24
+P00779,Planter set · Model 065,Garden,743.0,439.0,0.409152,,100
+P00780,Walking shoes · Model 065,Footwear,3151.0,2767.0,0.121866,4.9,21
+P00781,Wireless earbuds · Model 066,Electronics,5083.0,3172.0,0.375959,3.3,8
+P00782,Electric kettle · Model 066,Home & Kitchen,1878.0,1375.0,0.267838,2.8,21
+P00783,Study guide · Model 066,Books,610.0,521.0,0.145902,3.3,459
+P00784,Skin care kit · Model 066,Beauty,554.0,536.0,0.032491,4.7,98
+P00785,Cotton shirt · Model 066,Apparel,1163.0,969.0,0.16681,4.2,124
+P00786,Training mat · Model 066,Sports,1164.0,667.0,0.426976,4.0,39
+P00787,Puzzle set · Model 066,Toys,1076.0,604.0,0.438662,4.0,185
+P00788,Desk organizer · Model 066,Office,520.0,337.0,0.351923,4.1,85
+P00789,Car vacuum · Model 066,Automotive,1420.0,867.0,0.389437,3.9,10
+P00790,Coffee sampler · Model 066,Grocery,609.0,388.0,0.36289,4.4,307
+P00791,Planter set · Model 066,Garden,787.0,539.0,0.315121,2.7,320
+P00792,Walking shoes · Model 066,Footwear,2008.0,1314.0,0.345618,3.6,147
+P00793,Wireless earbuds · Model 067,Electronics,5653.0,3274.0,0.420838,4.5,32
+P00794,Electric kettle · Model 067,Home & Kitchen,2110.0,1628.0,0.228436,3.6,572
+P00795,Study guide · Model 067,Books,271.0,182.0,0.328413,4.2,
+P00796,Skin care kit · Model 067,Beauty,997.0,652.0,0.346038,3.4,233
+P00797,Cotton shirt · Model 067,Apparel,1386.0,1000.0,0.278499,3.7,217
+P00798,Training mat · Model 067,Sports,1147.0,749.0,0.346992,,361
+P00799,Puzzle set · Model 067,Toys,873.0,823.0,0.057274,3.9,8
+P00800,Desk organizer · Model 067,Office,847.0,665.0,0.214876,4.0,151
+P00801,Car vacuum · Model 067,Automotive,2191.0,1362.0,0.378366,3.8,221
+P00802,Coffee sampler · Model 067,Grocery,284.0,186.0,0.34507,3.7,1145
+P00803,Planter set · Model 067,Garden,590.0,551.0,0.066102,3.5,23
+P00804,Walking shoes · Model 067,Footwear,2302.0,1945.0,0.155083,4.7,22
+P00805,Wireless earbuds · Model 068,Electronics,4105.0,3391.0,0.173934,4.5,242
+P00806,Electric kettle · Model 068,Home & Kitchen,1840.0,1383.0,0.24837,4.3,8
+P00807,Study guide · Model 068,Books,575.0,340.0,0.408696,2.9,21
+P00808,Skin care kit · Model 068,Beauty,1078.0,859.0,0.203154,4.0,176
+P00809,Cotton shirt · Model 068,Apparel,1160.0,1028.0,0.113793,4.5,232
+P00810,Training mat · Model 068,Sports,1038.0,835.0,0.195568,3.1,71
+P00811,Puzzle set · Model 068,Toys,701.0,624.0,0.109843,4.3,187
+P00812,Desk organizer · Model 068,Office,835.0,763.0,0.086228,3.7,36
+P00813,Car vacuum · Model 068,Automotive,1916.0,1222.0,0.362213,2.9,149
+P00814,Coffee sampler · Model 068,Grocery,627.0,468.0,0.253589,4.0,56
+P00815,Planter set · Model 068,Garden,919.0,590.0,0.357998,4.3,107
+P00816,Walking shoes · Model 068,Footwear,2751.0,2251.0,0.181752,3.4,196
+P00817,Wireless earbuds · Model 069,Electronics,5702.0,3120.0,0.452824,,155
+P00818,Electric kettle · Model 069,Home & Kitchen,1564.0,1297.0,0.170716,3.5,35
+P00819,Study guide · Model 069,Books,385.0,332.0,0.137662,4.1,32
+P00820,Skin care kit · Model 069,Beauty,1206.0,1145.0,0.05058,4.3,30
+P00821,Cotton shirt · Model 069,Apparel,857.0,529.0,0.38273,4.0,32
+P00822,Training mat · Model 069,Sports,1969.0,1856.0,0.05739,4.3,54
+P00823,Puzzle set · Model 069,Toys,904.0,630.0,0.303097,2.8,26
+P00824,Desk organizer · Model 069,Office,618.0,356.0,0.423948,4.5,224
+P00825,Car vacuum · Model 069,Automotive,2397.0,2145.0,0.105131,3.5,13
+P00826,Coffee sampler · Model 069,Grocery,420.0,264.0,0.371429,4.7,577
+P00827,Planter set · Model 069,Garden,819.0,579.0,0.29304,4.3,231
+P00828,Walking shoes · Model 069,Footwear,2314.0,2091.0,0.09637,4.3,46
+P00829,Wireless earbuds · Model 070,Electronics,4274.0,3583.0,0.161675,3.8,4
+P00830,Electric kettle · Model 070,Home & Kitchen,2185.0,1597.0,0.269108,4.7,45
+P00831,Study guide · Model 070,Books,488.0,310.0,0.364754,4.4,290
+P00832,Skin care kit · Model 070,Beauty,1046.0,631.0,0.39675,4.2,148
+P00833,Cotton shirt · Model 070,Apparel,1334.0,1287.0,0.035232,3.6,174
+P00834,Training mat · Model 070,Sports,1200.0,1038.0,0.135,4.5,845
+P00835,Puzzle set · Model 070,Toys,448.0,300.0,0.330357,4.1,227
+P00836,Desk organizer · Model 070,Office,904.0,540.0,0.402655,,247
+P00837,Car vacuum · Model 070,Automotive,1129.0,1014.0,0.10186,4.1,10
+P00838,Coffee sampler · Model 070,Grocery,281.0,263.0,0.064057,3.6,200
+P00839,Planter set · Model 070,Garden,454.0,420.0,0.07489,2.7,27
+P00840,Walking shoes · Model 070,Footwear,3319.0,2785.0,0.160892,3.5,127
+P00841,Wireless earbuds · Model 071,Electronics,2543.0,2156.0,0.152182,3.2,73
+P00842,Electric kettle · Model 071,Home & Kitchen,1345.0,840.0,0.375465,4.4,62
+P00843,Study guide · Model 071,Books,609.0,442.0,0.27422,4.1,28
+P00844,Skin care kit · Model 071,Beauty,1055.0,710.0,0.327014,4.4,30
+P00845,Cotton shirt · Model 071,Apparel,959.0,740.0,0.228363,3.5,41
+P00846,Training mat · Model 071,Sports,1951.0,1354.0,0.305997,4.5,169
+P00847,Puzzle set · Model 071,Toys,1020.0,949.0,0.069608,4.4,234
+P00848,Desk organizer · Model 071,Office,693.0,412.0,0.405483,3.8,
+P00849,Car vacuum · Model 071,Automotive,1047.0,829.0,0.208214,3.3,563
+P00850,Coffee sampler · Model 071,Grocery,309.0,244.0,0.210356,4.1,183
+P00851,Planter set · Model 071,Garden,726.0,671.0,0.075758,3.6,54
+P00852,Walking shoes · Model 071,Footwear,2899.0,1809.0,0.375992,3.4,240
+P00853,Wireless earbuds · Model 072,Electronics,4067.0,2055.0,0.494714,3.6,124
+P00854,Electric kettle · Model 072,Home & Kitchen,2399.0,2170.0,0.095456,4.7,129
+P00855,Study guide · Model 072,Books,728.0,620.0,0.148352,,12
+P00856,Skin care kit · Model 072,Beauty,949.0,612.0,0.355111,3.2,38
+P00857,Cotton shirt · Model 072,Apparel,874.0,704.0,0.194508,4.6,7
+P00858,Training mat · Model 072,Sports,884.0,550.0,0.377828,3.6,82
+P00859,Puzzle set · Model 072,Toys,702.0,551.0,0.2151,4.2,63
+P00860,Desk organizer · Model 072,Office,871.0,773.0,0.112514,4.0,77
+P00861,Car vacuum · Model 072,Automotive,2711.0,2079.0,0.233124,3.4,48
+P00862,Coffee sampler · Model 072,Grocery,371.0,344.0,0.072776,4.8,47
+P00863,Planter set · Model 072,Garden,449.0,344.0,0.233853,4.3,17
+P00864,Walking shoes · Model 072,Footwear,1297.0,1146.0,0.116423,3.6,244
+P00865,Wireless earbuds · Model 073,Electronics,2997.0,2192.0,0.268602,3.0,110
+P00866,Electric kettle · Model 073,Home & Kitchen,2166.0,1428.0,0.34072,4.6,85
+P00867,Study guide · Model 073,Books,483.0,302.0,0.374741,4.2,231
+P00868,Skin care kit · Model 073,Beauty,951.0,600.0,0.369085,3.5,168
+P00869,Cotton shirt · Model 073,Apparel,1641.0,1349.0,0.17794,3.9,675
+P00870,Training mat · Model 073,Sports,883.0,537.0,0.391846,3.5,75
+P00871,Puzzle set · Model 073,Toys,964.0,678.0,0.29668,3.3,106
+P00872,Desk organizer · Model 073,Office,580.0,496.0,0.144828,3.9,260
+P00873,Car vacuum · Model 073,Automotive,1077.0,670.0,0.377902,3.3,61
+P00874,Coffee sampler · Model 073,Grocery,298.0,178.0,0.402685,,78
+P00875,Planter set · Model 073,Garden,898.0,840.0,0.064588,4.0,302
+P00876,Walking shoes · Model 073,Footwear,2270.0,1360.0,0.400881,3.4,1208
+P00877,Wireless earbuds · Model 074,Electronics,4302.0,2184.0,0.492329,3.7,18
+P00878,Electric kettle · Model 074,Home & Kitchen,872.0,800.0,0.082569,4.6,265
+P00879,Study guide · Model 074,Books,432.0,263.0,0.391204,3.4,31
+P00880,Skin care kit · Model 074,Beauty,956.0,815.0,0.14749,3.8,158
+P00881,Cotton shirt · Model 074,Apparel,744.0,654.0,0.120968,4.8,41
+P00882,Training mat · Model 074,Sports,1315.0,1110.0,0.155894,3.9,1342
+P00883,Puzzle set · Model 074,Toys,492.0,334.0,0.321138,4.1,12
+P00884,Desk organizer · Model 074,Office,428.0,349.0,0.184579,3.2,199
+P00885,Car vacuum · Model 074,Automotive,2664.0,1590.0,0.403153,4.2,93
+P00886,Coffee sampler · Model 074,Grocery,229.0,199.0,0.131004,4.1,1718
+P00887,Planter set · Model 074,Garden,985.0,717.0,0.272081,3.7,347
+P00888,Walking shoes · Model 074,Footwear,1252.0,1213.0,0.03115,4.6,8
+P00889,Wireless earbuds · Model 075,Electronics,4584.0,3568.0,0.22164,4.2,181
+P00890,Electric kettle · Model 075,Home & Kitchen,2145.0,1642.0,0.234499,3.1,10
+P00891,Study guide · Model 075,Books,403.0,250.0,0.379653,3.9,87
+P00892,Skin care kit · Model 075,Beauty,934.0,844.0,0.09636,4.0,60
+P00893,Cotton shirt · Model 075,Apparel,1327.0,1131.0,0.147702,,20
+P00894,Training mat · Model 075,Sports,2070.0,1755.0,0.152174,4.2,988
+P00895,Puzzle set · Model 075,Toys,1073.0,611.0,0.430568,4.0,165
+P00896,Desk organizer · Model 075,Office,305.0,259.0,0.15082,3.7,69
+P00897,Car vacuum · Model 075,Automotive,2922.0,2020.0,0.308693,3.8,18
+P00898,Coffee sampler · Model 075,Grocery,317.0,263.0,0.170347,4.0,93
+P00899,Planter set · Model 075,Garden,905.0,684.0,0.244199,2.8,51
+P00900,Walking shoes · Model 075,Footwear,1448.0,1137.0,0.214779,4.2,162
+P00901,Wireless earbuds · Model 076,Electronics,3172.0,2177.0,0.313682,3.9,
+P00902,Electric kettle · Model 076,Home & Kitchen,2428.0,1885.0,0.223641,4.0,189
+P00903,Study guide · Model 076,Books,647.0,441.0,0.318393,3.1,145
+P00904,Skin care kit · Model 076,Beauty,1384.0,1338.0,0.033237,4.3,34
+P00905,Cotton shirt · Model 076,Apparel,930.0,585.0,0.370968,3.2,117
+P00906,Training mat · Model 076,Sports,1415.0,933.0,0.340636,4.4,91
+P00907,Puzzle set · Model 076,Toys,358.0,310.0,0.134078,4.7,525
+P00908,Desk organizer · Model 076,Office,602.0,353.0,0.413621,3.9,41
+P00909,Car vacuum · Model 076,Automotive,2505.0,1883.0,0.248303,4.7,27
+P00910,Coffee sampler · Model 076,Grocery,694.0,460.0,0.337176,4.1,205
+P00911,Planter set · Model 076,Garden,1283.0,879.0,0.314887,4.4,79
+P00912,Walking shoes · Model 076,Footwear,1474.0,995.0,0.324966,,49
+P00913,Wireless earbuds · Model 077,Electronics,2167.0,1163.0,0.463313,3.9,39
+P00914,Electric kettle · Model 077,Home & Kitchen,2221.0,1434.0,0.354345,3.2,510
+P00915,Study guide · Model 077,Books,439.0,350.0,0.202733,4.9,83
+P00916,Skin care kit · Model 077,Beauty,1283.0,1026.0,0.200312,3.8,265
+P00917,Cotton shirt · Model 077,Apparel,1442.0,1189.0,0.175451,4.1,655
+P00918,Training mat · Model 077,Sports,1273.0,1204.0,0.054203,4.2,7
+P00919,Puzzle set · Model 077,Toys,689.0,555.0,0.194485,3.7,10
+P00920,Desk organizer · Model 077,Office,976.0,792.0,0.188525,3.9,296
+P00921,Car vacuum · Model 077,Automotive,2873.0,2388.0,0.168813,4.2,108
+P00922,Coffee sampler · Model 077,Grocery,660.0,456.0,0.309091,3.9,23
+P00923,Planter set · Model 077,Garden,879.0,828.0,0.05802,2.7,73
+P00924,Walking shoes · Model 077,Footwear,1805.0,1336.0,0.259834,3.5,312
+P00925,Wireless earbuds · Model 078,Electronics,1830.0,1040.0,0.431694,4.0,18
+P00926,Electric kettle · Model 078,Home & Kitchen,2238.0,1803.0,0.19437,3.5,15
+P00927,Study guide · Model 078,Books,444.0,386.0,0.130631,3.2,205
+P00928,Skin care kit · Model 078,Beauty,497.0,395.0,0.205231,3.6,316
+P00929,Cotton shirt · Model 078,Apparel,539.0,378.0,0.298701,4.5,398
+P00930,Training mat · Model 078,Sports,1997.0,1858.0,0.069604,4.4,29
+P00931,Puzzle set · Model 078,Toys,530.0,405.0,0.235849,,24
+P00932,Desk organizer · Model 078,Office,836.0,629.0,0.247608,4.0,248
+P00933,Car vacuum · Model 078,Automotive,2687.0,2564.0,0.045776,3.8,3112
+P00934,Coffee sampler · Model 078,Grocery,398.0,239.0,0.399497,4.2,88
+P00935,Planter set · Model 078,Garden,1308.0,1133.0,0.133792,4.3,146
+P00936,Walking shoes · Model 078,Footwear,2558.0,1957.0,0.234949,3.0,44
+P00937,Wireless earbuds · Model 079,Electronics,2401.0,1494.0,0.377759,4.2,61
+P00938,Electric kettle · Model 079,Home & Kitchen,2140.0,1928.0,0.099065,3.6,40
+P00939,Study guide · Model 079,Books,354.0,285.0,0.194915,3.1,72
+P00940,Skin care kit · Model 079,Beauty,819.0,526.0,0.357753,4.8,3273
+P00941,Cotton shirt · Model 079,Apparel,864.0,758.0,0.122685,3.6,59
+P00942,Training mat · Model 079,Sports,674.0,540.0,0.198813,4.0,52
+P00943,Puzzle set · Model 079,Toys,373.0,338.0,0.093834,3.1,187
+P00944,Desk organizer · Model 079,Office,983.0,692.0,0.296033,3.1,28
+P00945,Car vacuum · Model 079,Automotive,1499.0,1138.0,0.240827,3.4,499
+P00946,Coffee sampler · Model 079,Grocery,223.0,149.0,0.331839,3.8,31
+P00947,Planter set · Model 079,Garden,924.0,576.0,0.376623,4.8,60
+P00948,Walking shoes · Model 079,Footwear,1619.0,1285.0,0.2063,3.6,37
+P00949,Wireless earbuds · Model 080,Electronics,4175.0,3115.0,0.253892,3.3,179
+P00950,Electric kettle · Model 080,Home & Kitchen,1903.0,1600.0,0.159222,,362
+P00951,Study guide · Model 080,Books,265.0,185.0,0.301887,4.6,635
+P00952,Skin care kit · Model 080,Beauty,691.0,653.0,0.054993,3.6,211
+P00953,Cotton shirt · Model 080,Apparel,1485.0,1050.0,0.292929,4.0,96
+P00954,Training mat · Model 080,Sports,2090.0,1807.0,0.135407,4.2,
+P00955,Puzzle set · Model 080,Toys,527.0,382.0,0.275142,3.9,136
+P00956,Desk organizer · Model 080,Office,621.0,388.0,0.375201,4.1,12
+P00957,Car vacuum · Model 080,Automotive,2848.0,2546.0,0.106039,4.6,199
+P00958,Coffee sampler · Model 080,Grocery,686.0,656.0,0.043732,3.2,63
+P00959,Planter set · Model 080,Garden,949.0,813.0,0.143309,3.9,59
+P00960,Walking shoes · Model 080,Footwear,3260.0,2445.0,0.25,3.6,64
+P00961,Wireless earbuds · Model 081,Electronics,2262.0,1910.0,0.155615,3.8,155
+P00962,Electric kettle · Model 081,Home & Kitchen,1685.0,1497.0,0.111573,3.2,151
+P00963,Study guide · Model 081,Books,747.0,433.0,0.420348,4.4,239
+P00964,Skin care kit · Model 081,Beauty,783.0,465.0,0.40613,4.3,66
+P00965,Cotton shirt · Model 081,Apparel,1680.0,1507.0,0.102976,4.5,47
+P00966,Training mat · Model 081,Sports,1670.0,1066.0,0.361677,3.5,123
+P00967,Puzzle set · Model 081,Toys,432.0,401.0,0.071759,3.5,48
+P00968,Desk organizer · Model 081,Office,518.0,477.0,0.079151,2.7,113
+P00969,Car vacuum · Model 081,Automotive,2358.0,2015.0,0.145462,,150
+P00970,Coffee sampler · Model 081,Grocery,350.0,217.0,0.38,3.9,78
+P00971,Planter set · Model 081,Garden,1141.0,766.0,0.328659,3.2,1376
+P00972,Walking shoes · Model 081,Footwear,2102.0,1429.0,0.320171,3.9,91
+P00973,Wireless earbuds · Model 082,Electronics,2242.0,1394.0,0.378234,4.3,62
+P00974,Electric kettle · Model 082,Home & Kitchen,1836.0,1586.0,0.136166,4.3,120
+P00975,Study guide · Model 082,Books,587.0,544.0,0.073254,4.5,151
+P00976,Skin care kit · Model 082,Beauty,984.0,904.0,0.081301,4.6,967
+P00977,Cotton shirt · Model 082,Apparel,1149.0,1062.0,0.075718,4.3,12
+P00978,Training mat · Model 082,Sports,1156.0,946.0,0.181661,4.6,118
+P00979,Puzzle set · Model 082,Toys,482.0,386.0,0.19917,4.6,86
+P00980,Desk organizer · Model 082,Office,361.0,303.0,0.160665,3.5,34
+P00981,Car vacuum · Model 082,Automotive,1284.0,934.0,0.272586,3.1,15
+P00982,Coffee sampler · Model 082,Grocery,704.0,619.0,0.120739,2.8,151
+P00983,Planter set · Model 082,Garden,615.0,368.0,0.401626,4.3,213
+P00984,Walking shoes · Model 082,Footwear,2046.0,1520.0,0.257087,4.3,88
+P00985,Wireless earbuds · Model 083,Electronics,5192.0,4177.0,0.195493,4.9,53
+P00986,Electric kettle · Model 083,Home & Kitchen,2289.0,2124.0,0.072084,3.5,232
+P00987,Study guide · Model 083,Books,520.0,377.0,0.275,4.2,228
+P00988,Skin care kit · Model 083,Beauty,1052.0,643.0,0.388783,,180
+P00989,Cotton shirt · Model 083,Apparel,529.0,404.0,0.236295,3.0,125
+P00990,Training mat · Model 083,Sports,747.0,464.0,0.378849,4.7,270
+P00991,Puzzle set · Model 083,Toys,829.0,729.0,0.120627,3.7,45
+P00992,Desk organizer · Model 083,Office,546.0,498.0,0.087912,4.0,39
+P00993,Car vacuum · Model 083,Automotive,2247.0,2002.0,0.109034,4.9,9
+P00994,Coffee sampler · Model 083,Grocery,325.0,196.0,0.396923,3.6,52
+P00995,Planter set · Model 083,Garden,786.0,514.0,0.346056,4.3,35
+P00996,Walking shoes · Model 083,Footwear,1344.0,1154.0,0.141369,4.5,6
+P00997,Wireless earbuds · Model 084,Electronics,4348.0,3373.0,0.224241,3.4,753
+P00998,Electric kettle · Model 084,Home & Kitchen,1996.0,1491.0,0.253006,4.9,64
+P00999,Study guide · Model 084,Books,234.0,157.0,0.32906,3.7,431
+P01000,Skin care kit · Model 084,Beauty,1010.0,745.0,0.262376,4.6,61
+P01001,Cotton shirt · Model 084,Apparel,1573.0,993.0,0.368722,3.1,420
+P01002,Training mat · Model 084,Sports,1289.0,1108.0,0.140419,4.8,22
+P01003,Puzzle set · Model 084,Toys,972.0,922.0,0.05144,4.1,115
+P01004,Desk organizer · Model 084,Office,907.0,613.0,0.324146,3.2,13
+P01005,Car vacuum · Model 084,Automotive,2279.0,1624.0,0.287407,3.3,142
+P01006,Coffee sampler · Model 084,Grocery,304.0,258.0,0.151316,4.3,62
+P01007,Planter set · Model 084,Garden,450.0,330.0,0.266667,,
+P01008,Walking shoes · Model 084,Footwear,1361.0,1251.0,0.080823,3.3,40
+P01009,Wireless earbuds · Model 085,Electronics,2218.0,1677.0,0.243913,4.2,7
+P01010,Electric kettle · Model 085,Home & Kitchen,2470.0,2174.0,0.119838,4.1,17
+P01011,Study guide · Model 085,Books,394.0,346.0,0.121827,4.0,28
+P01012,Skin care kit · Model 085,Beauty,1269.0,825.0,0.349882,3.4,278
+P01013,Cotton shirt · Model 085,Apparel,1050.0,597.0,0.431429,3.9,488
+P01014,Training mat · Model 085,Sports,1382.0,1042.0,0.24602,4.6,203
+P01015,Puzzle set · Model 085,Toys,973.0,765.0,0.213772,3.5,65
+P01016,Desk organizer · Model 085,Office,670.0,596.0,0.110448,4.0,86
+P01017,Car vacuum · Model 085,Automotive,1803.0,1746.0,0.031614,2.7,10
+P01018,Coffee sampler · Model 085,Grocery,362.0,233.0,0.356354,4.0,10
+P01019,Planter set · Model 085,Garden,640.0,385.0,0.398438,3.5,34
+P01020,Walking shoes · Model 085,Footwear,1543.0,1376.0,0.108231,4.4,601
+P01021,Wireless earbuds · Model 086,Electronics,4083.0,3142.0,0.230468,4.8,309
+P01022,Electric kettle · Model 086,Home & Kitchen,2234.0,1554.0,0.304387,4.3,21
+P01023,Study guide · Model 086,Books,699.0,582.0,0.167382,3.5,167
+P01024,Skin care kit · Model 086,Beauty,847.0,574.0,0.322314,4.0,1530
+P01025,Cotton shirt · Model 086,Apparel,798.0,454.0,0.431078,3.2,7
+P01026,Training mat · Model 086,Sports,1350.0,797.0,0.40963,,102
+P01027,Puzzle set · Model 086,Toys,1063.0,660.0,0.379116,4.0,8
+P01028,Desk organizer · Model 086,Office,394.0,356.0,0.096447,3.7,29
+P01029,Car vacuum · Model 086,Automotive,2308.0,2048.0,0.112652,4.1,223
+P01030,Coffee sampler · Model 086,Grocery,669.0,581.0,0.13154,3.7,74
+P01031,Planter set · Model 086,Garden,872.0,539.0,0.381881,4.1,67
+P01032,Walking shoes · Model 086,Footwear,2624.0,2507.0,0.044588,3.5,260
+P01033,Wireless earbuds · Model 087,Electronics,4940.0,4146.0,0.160729,4.0,79
+P01034,Electric kettle · Model 087,Home & Kitchen,1594.0,1438.0,0.097867,3.8,129
+P01035,Study guide · Model 087,Books,279.0,250.0,0.103943,3.3,78
+P01036,Skin care kit · Model 087,Beauty,849.0,730.0,0.140165,3.7,23
+P01037,Cotton shirt · Model 087,Apparel,1180.0,705.0,0.402542,4.0,312
+P01038,Training mat · Model 087,Sports,1910.0,1520.0,0.204188,4.7,33
+P01039,Puzzle set · Model 087,Toys,912.0,760.0,0.166667,4.1,87
+P01040,Desk organizer · Model 087,Office,768.0,462.0,0.398438,3.8,31
+P01041,Car vacuum · Model 087,Automotive,1825.0,1415.0,0.224658,4.1,18
+P01042,Coffee sampler · Model 087,Grocery,402.0,275.0,0.31592,4.1,20
+P01043,Planter set · Model 087,Garden,500.0,433.0,0.134,2.7,91
+P01044,Walking shoes · Model 087,Footwear,2045.0,1844.0,0.098289,3.6,118
+P01045,Wireless earbuds · Model 088,Electronics,2203.0,1102.0,0.499773,,121
+P01046,Electric kettle · Model 088,Home & Kitchen,2025.0,1288.0,0.363951,4.8,361
+P01047,Study guide · Model 088,Books,280.0,224.0,0.2,4.6,65
+P01048,Skin care kit · Model 088,Beauty,627.0,590.0,0.059011,4.2,177
+P01049,Cotton shirt · Model 088,Apparel,1395.0,939.0,0.326882,3.0,134
+P01050,Training mat · Model 088,Sports,854.0,617.0,0.277518,4.0,34
+P01051,Puzzle set · Model 088,Toys,614.0,476.0,0.224756,4.6,13
+P01052,Desk organizer · Model 088,Office,374.0,284.0,0.240642,3.6,42
+P01053,Car vacuum · Model 088,Automotive,2209.0,1866.0,0.155274,3.4,132
+P01054,Coffee sampler · Model 088,Grocery,519.0,339.0,0.346821,3.1,65
+P01055,Planter set · Model 088,Garden,682.0,394.0,0.422287,3.4,22
+P01056,Walking shoes · Model 088,Footwear,3771.0,2963.0,0.214267,3.7,24
+P01057,Wireless earbuds · Model 089,Electronics,5123.0,4304.0,0.159867,4.0,36
+P01058,Electric kettle · Model 089,Home & Kitchen,1485.0,927.0,0.375758,4.0,91
+P01059,Study guide · Model 089,Books,679.0,381.0,0.438881,4.4,312
+P01060,Skin care kit · Model 089,Beauty,884.0,787.0,0.109729,4.7,
+P01061,Cotton shirt · Model 089,Apparel,1008.0,585.0,0.419643,3.8,141
+P01062,Training mat · Model 089,Sports,1346.0,1061.0,0.211738,3.5,96
+P01063,Puzzle set · Model 089,Toys,812.0,696.0,0.142857,4.5,41
+P01064,Desk organizer · Model 089,Office,912.0,694.0,0.239035,,95
+P01065,Car vacuum · Model 089,Automotive,2588.0,1882.0,0.272798,3.8,61
+P01066,Coffee sampler · Model 089,Grocery,306.0,255.0,0.166667,4.5,646
+P01067,Planter set · Model 089,Garden,1071.0,619.0,0.422035,2.7,247
+P01068,Walking shoes · Model 089,Footwear,3113.0,2263.0,0.273049,4.4,51
+P01069,Wireless earbuds · Model 090,Electronics,4963.0,2909.0,0.413863,3.9,250
+P01070,Electric kettle · Model 090,Home & Kitchen,2002.0,1448.0,0.276723,3.2,198
+P01071,Study guide · Model 090,Books,249.0,198.0,0.204819,4.5,14
+P01072,Skin care kit · Model 090,Beauty,1412.0,1109.0,0.214589,3.9,33
+P01073,Cotton shirt · Model 090,Apparel,793.0,611.0,0.229508,3.1,845
+P01074,Training mat · Model 090,Sports,1658.0,967.0,0.416767,4.1,123
+P01075,Puzzle set · Model 090,Toys,1064.0,638.0,0.400376,4.2,130
+P01076,Desk organizer · Model 090,Office,902.0,772.0,0.144124,4.2,78
+P01077,Car vacuum · Model 090,Automotive,2159.0,1515.0,0.298286,3.1,144
+P01078,Coffee sampler · Model 090,Grocery,596.0,394.0,0.338926,4.6,124
+P01079,Planter set · Model 090,Garden,422.0,399.0,0.054502,4.5,128
+P01080,Walking shoes · Model 090,Footwear,1286.0,1114.0,0.133748,3.1,48
+P01081,Wireless earbuds · Model 091,Electronics,3735.0,2208.0,0.408835,4.5,250
+P01082,Electric kettle · Model 091,Home & Kitchen,2675.0,1540.0,0.424299,3.5,11
+P01083,Study guide · Model 091,Books,670.0,454.0,0.322388,,119
+P01084,Skin care kit · Model 091,Beauty,691.0,639.0,0.075253,4.0,217
+P01085,Cotton shirt · Model 091,Apparel,1320.0,858.0,0.35,3.9,51
+P01086,Training mat · Model 091,Sports,1201.0,704.0,0.413822,4.4,280
+P01087,Puzzle set · Model 091,Toys,869.0,580.0,0.332566,3.9,47
+P01088,Desk organizer · Model 091,Office,555.0,537.0,0.032432,4.2,24
+P01089,Car vacuum · Model 091,Automotive,2315.0,1924.0,0.168898,3.3,54
+P01090,Coffee sampler · Model 091,Grocery,422.0,362.0,0.14218,4.8,118
+P01091,Planter set · Model 091,Garden,479.0,418.0,0.127349,2.7,83
+P01092,Walking shoes · Model 091,Footwear,2340.0,2093.0,0.105556,3.2,20
+P01093,Wireless earbuds · Model 092,Electronics,4464.0,3708.0,0.169355,3.2,126
+P01094,Electric kettle · Model 092,Home & Kitchen,1748.0,1078.0,0.383295,3.8,18
+P01095,Study guide · Model 092,Books,448.0,375.0,0.162946,4.3,37
+P01096,Skin care kit · Model 092,Beauty,617.0,408.0,0.338736,4.4,143
+P01097,Cotton shirt · Model 092,Apparel,1431.0,1311.0,0.083857,3.1,234
+P01098,Training mat · Model 092,Sports,1552.0,949.0,0.388531,4.6,23
+P01099,Puzzle set · Model 092,Toys,583.0,475.0,0.185249,3.9,27
+P01100,Desk organizer · Model 092,Office,769.0,514.0,0.331599,4.2,74
+P01101,Car vacuum · Model 092,Automotive,2113.0,1330.0,0.370563,3.9,28
+P01102,Coffee sampler · Model 092,Grocery,382.0,245.0,0.358639,,187
+P01103,Planter set · Model 092,Garden,1308.0,1010.0,0.227829,3.6,297
+P01104,Walking shoes · Model 092,Footwear,1845.0,1704.0,0.076423,4.1,489
+P01105,Wireless earbuds · Model 093,Electronics,3785.0,3109.0,0.1786,3.7,54
+P01106,Electric kettle · Model 093,Home & Kitchen,1261.0,957.0,0.241079,3.4,190
+P01107,Study guide · Model 093,Books,656.0,461.0,0.297256,4.1,30
+P01108,Skin care kit · Model 093,Beauty,1179.0,931.0,0.210348,3.2,33
+P01109,Cotton shirt · Model 093,Apparel,1544.0,962.0,0.376943,4.8,378
+P01110,Training mat · Model 093,Sports,893.0,582.0,0.348264,4.0,120
+P01111,Puzzle set · Model 093,Toys,832.0,751.0,0.097356,4.4,19
+P01112,Desk organizer · Model 093,Office,449.0,431.0,0.040089,4.7,119
+P01113,Car vacuum · Model 093,Automotive,1539.0,1372.0,0.108512,3.4,
+P01114,Coffee sampler · Model 093,Grocery,697.0,399.0,0.427547,4.3,64
+P01115,Planter set · Model 093,Garden,1020.0,669.0,0.344118,4.3,80
+P01116,Walking shoes · Model 093,Footwear,2724.0,2502.0,0.081498,4.0,45
+P01117,Wireless earbuds · Model 094,Electronics,3301.0,1633.0,0.505301,4.7,71
+P01118,Electric kettle · Model 094,Home & Kitchen,1847.0,1568.0,0.151056,4.1,493
+P01119,Study guide · Model 094,Books,419.0,325.0,0.224344,4.2,80
+P01120,Skin care kit · Model 094,Beauty,604.0,404.0,0.331126,4.0,28
+P01121,Cotton shirt · Model 094,Apparel,592.0,488.0,0.175676,,620
+P01122,Training mat · Model 094,Sports,1992.0,1125.0,0.435241,4.5,91
+P01123,Puzzle set · Model 094,Toys,767.0,493.0,0.357236,3.7,187
+P01124,Desk organizer · Model 094,Office,603.0,450.0,0.253731,4.8,56
+P01125,Car vacuum · Model 094,Automotive,2562.0,1528.0,0.403591,3.0,39
+P01126,Coffee sampler · Model 094,Grocery,487.0,369.0,0.2423,4.1,493
+P01127,Planter set · Model 094,Garden,1338.0,1008.0,0.246637,4.4,85
+P01128,Walking shoes · Model 094,Footwear,2793.0,1705.0,0.389545,4.5,504
+P01129,Wireless earbuds · Model 095,Electronics,2243.0,1193.0,0.468123,4.0,155
+P01130,Electric kettle · Model 095,Home & Kitchen,1514.0,1334.0,0.11889,4.5,48
+P01131,Study guide · Model 095,Books,421.0,249.0,0.408551,4.1,112
+P01132,Skin care kit · Model 095,Beauty,1393.0,935.0,0.328787,4.1,73
+P01133,Cotton shirt · Model 095,Apparel,752.0,649.0,0.136968,3.9,42
+P01134,Training mat · Model 095,Sports,1362.0,1068.0,0.215859,4.4,51
+P01135,Puzzle set · Model 095,Toys,500.0,428.0,0.144,4.4,383
+P01136,Desk organizer · Model 095,Office,667.0,533.0,0.2009,4.4,140
+P01137,Car vacuum · Model 095,Automotive,2159.0,1900.0,0.119963,3.4,46
+P01138,Coffee sampler · Model 095,Grocery,220.0,183.0,0.168182,3.8,91
+P01139,Planter set · Model 095,Garden,1250.0,766.0,0.3872,4.3,285
+P01140,Walking shoes · Model 095,Footwear,2615.0,2031.0,0.223327,,14
+P01141,Wireless earbuds · Model 096,Electronics,2763.0,1484.0,0.462903,3.1,55
+P01142,Electric kettle · Model 096,Home & Kitchen,986.0,821.0,0.167343,3.8,32
+P01143,Study guide · Model 096,Books,558.0,491.0,0.120072,4.0,19
+P01144,Skin care kit · Model 096,Beauty,1424.0,1242.0,0.127809,3.3,227
+P01145,Cotton shirt · Model 096,Apparel,1543.0,1095.0,0.290343,4.3,90
+P01146,Training mat · Model 096,Sports,1546.0,1398.0,0.095731,4.1,57
+P01147,Puzzle set · Model 096,Toys,616.0,523.0,0.150974,3.1,57
+P01148,Desk organizer · Model 096,Office,466.0,393.0,0.156652,3.9,511
+P01149,Car vacuum · Model 096,Automotive,2569.0,1925.0,0.250681,4.7,77
+P01150,Coffee sampler · Model 096,Grocery,225.0,141.0,0.373333,3.6,243
+P01151,Planter set · Model 096,Garden,413.0,294.0,0.288136,4.1,37
+P01152,Walking shoes · Model 096,Footwear,2309.0,1343.0,0.418363,3.7,50
+P01153,Wireless earbuds · Model 097,Electronics,4212.0,2346.0,0.44302,3.4,1804
+P01154,Electric kettle · Model 097,Home & Kitchen,2186.0,1938.0,0.113449,4.4,41
+P01155,Study guide · Model 097,Books,312.0,224.0,0.282051,3.3,9
+P01156,Skin care kit · Model 097,Beauty,885.0,761.0,0.140113,4.0,83
+P01157,Cotton shirt · Model 097,Apparel,1110.0,666.0,0.4,4.3,122
+P01158,Training mat · Model 097,Sports,2093.0,1688.0,0.193502,3.2,20
+P01159,Puzzle set · Model 097,Toys,839.0,582.0,0.306317,,60
+P01160,Desk organizer · Model 097,Office,461.0,412.0,0.106291,3.3,28
+P01161,Car vacuum · Model 097,Automotive,2437.0,2348.0,0.03652,3.5,16
+P01162,Coffee sampler · Model 097,Grocery,597.0,458.0,0.232831,3.9,12
+P01163,Planter set · Model 097,Garden,1210.0,847.0,0.3,3.1,336
+P01164,Walking shoes · Model 097,Footwear,1177.0,906.0,0.230246,3.7,74
+P01165,Wireless earbuds · Model 098,Electronics,5036.0,3092.0,0.386021,3.1,75
+P01166,Electric kettle · Model 098,Home & Kitchen,955.0,675.0,0.293194,4.0,
+P01167,Study guide · Model 098,Books,291.0,268.0,0.079038,3.7,169
+P01168,Skin care kit · Model 098,Beauty,1201.0,858.0,0.285595,3.2,235
+P01169,Cotton shirt · Model 098,Apparel,1559.0,920.0,0.409878,4.5,97
+P01170,Training mat · Model 098,Sports,1379.0,1098.0,0.203771,4.1,6
+P01171,Puzzle set · Model 098,Toys,826.0,720.0,0.128329,4.0,86
+P01172,Desk organizer · Model 098,Office,375.0,217.0,0.421333,3.5,65
+P01173,Car vacuum · Model 098,Automotive,2581.0,2381.0,0.077489,2.9,10
+P01174,Coffee sampler · Model 098,Grocery,402.0,385.0,0.042289,3.1,67
+P01175,Planter set · Model 098,Garden,931.0,591.0,0.365199,4.3,152
+P01176,Walking shoes · Model 098,Footwear,3756.0,3556.0,0.053248,3.2,1196
+P01177,Wireless earbuds · Model 099,Electronics,4286.0,3433.0,0.19902,4.0,111
+P01178,Electric kettle · Model 099,Home & Kitchen,852.0,531.0,0.376761,,1041
+P01179,Study guide · Model 099,Books,681.0,639.0,0.061674,2.7,239
+P01180,Skin care kit · Model 099,Beauty,971.0,752.0,0.225541,4.0,268
+P01181,Cotton shirt · Model 099,Apparel,1645.0,1382.0,0.159878,4.6,245
+P01182,Training mat · Model 099,Sports,1254.0,1029.0,0.179426,4.3,133
+P01183,Puzzle set · Model 099,Toys,351.0,298.0,0.150997,4.2,41
+P01184,Desk organizer · Model 099,Office,652.0,510.0,0.217791,4.0,121
+P01185,Car vacuum · Model 099,Automotive,2543.0,2151.0,0.154149,3.6,96
+P01186,Coffee sampler · Model 099,Grocery,406.0,292.0,0.280788,4.0,48
+P01187,Planter set · Model 099,Garden,1112.0,702.0,0.368705,3.3,135
+P01188,Walking shoes · Model 099,Footwear,1700.0,1075.0,0.367647,3.9,325
+P01189,Wireless earbuds · Model 100,Electronics,3734.0,2517.0,0.325924,3.7,100
+P01190,Electric kettle · Model 100,Home & Kitchen,2204.0,1614.0,0.267695,4.3,253
+P01191,Study guide · Model 100,Books,698.0,563.0,0.19341,4.1,47
+P01192,Skin care kit · Model 100,Beauty,551.0,325.0,0.410163,4.3,55
+P01193,Cotton shirt · Model 100,Apparel,1055.0,948.0,0.101422,4.0,528
+P01194,Training mat · Model 100,Sports,1744.0,1124.0,0.355505,3.9,89
+P01195,Puzzle set · Model 100,Toys,935.0,567.0,0.393583,3.3,507
+P01196,Desk organizer · Model 100,Office,680.0,577.0,0.151471,2.7,218
+P01197,Car vacuum · Model 100,Automotive,1637.0,1488.0,0.09102,,17
+P01198,Coffee sampler · Model 100,Grocery,480.0,323.0,0.327083,4.6,53
+P01199,Planter set · Model 100,Garden,535.0,335.0,0.373832,3.2,568
+P01200,Walking shoes · Model 100,Footwear,2858.0,2581.0,0.096921,3.3,44
+P01201,Wireless earbuds · Model 101,Electronics,5435.0,4227.0,0.222263,4.7,105
+P01202,Electric kettle · Model 101,Home & Kitchen,901.0,644.0,0.285239,3.3,385
+P01203,Study guide · Model 101,Books,318.0,228.0,0.283019,3.9,46
+P01204,Skin care kit · Model 101,Beauty,616.0,524.0,0.149351,3.7,128
+P01205,Cotton shirt · Model 101,Apparel,1069.0,692.0,0.352666,3.3,313
+P01206,Training mat · Model 101,Sports,669.0,475.0,0.289985,4.1,230
+P01207,Puzzle set · Model 101,Toys,428.0,368.0,0.140187,3.3,23
+P01208,Desk organizer · Model 101,Office,311.0,259.0,0.167203,4.3,27
+P01209,Car vacuum · Model 101,Automotive,2582.0,1894.0,0.26646,3.3,282
+P01210,Coffee sampler · Model 101,Grocery,642.0,581.0,0.095016,4.1,27
+P01211,Planter set · Model 101,Garden,999.0,611.0,0.388388,3.3,95
+P01212,Walking shoes · Model 101,Footwear,3445.0,3281.0,0.047605,4.6,93
+P01213,Wireless earbuds · Model 102,Electronics,1772.0,1197.0,0.324492,3.7,28
+P01214,Electric kettle · Model 102,Home & Kitchen,1952.0,1871.0,0.041496,4.2,214
+P01215,Study guide · Model 102,Books,528.0,371.0,0.297348,4.1,84
+P01216,Skin care kit · Model 102,Beauty,1388.0,1322.0,0.04755,,10
+P01217,Cotton shirt · Model 102,Apparel,910.0,715.0,0.214286,4.4,18
+P01218,Training mat · Model 102,Sports,1079.0,1009.0,0.064875,3.6,42
+P01219,Puzzle set · Model 102,Toys,1008.0,959.0,0.048611,4.2,
+P01220,Desk organizer · Model 102,Office,792.0,447.0,0.435606,3.9,58
+P01221,Car vacuum · Model 102,Automotive,2616.0,1745.0,0.332951,2.9,107
+P01222,Coffee sampler · Model 102,Grocery,605.0,410.0,0.322314,4.1,521
+P01223,Planter set · Model 102,Garden,1022.0,907.0,0.112524,3.5,277
+P01224,Walking shoes · Model 102,Footwear,1729.0,1022.0,0.408907,4.1,181
+P01225,Wireless earbuds · Model 103,Electronics,3434.0,1883.0,0.45166,3.1,293
+P01226,Electric kettle · Model 103,Home & Kitchen,1400.0,991.0,0.292143,4.6,11
+P01227,Study guide · Model 103,Books,398.0,375.0,0.057789,4.2,219
+P01228,Skin care kit · Model 103,Beauty,706.0,486.0,0.311615,4.5,158
+P01229,Cotton shirt · Model 103,Apparel,672.0,606.0,0.098214,3.2,132
+P01230,Training mat · Model 103,Sports,1331.0,775.0,0.417731,3.7,106
+P01231,Puzzle set · Model 103,Toys,535.0,407.0,0.239252,3.6,513
+P01232,Desk organizer · Model 103,Office,500.0,298.0,0.404,4.8,58
+P01233,Car vacuum · Model 103,Automotive,1814.0,1055.0,0.418412,3.6,204
+P01234,Coffee sampler · Model 103,Grocery,445.0,263.0,0.408989,4.1,211
+P01235,Planter set · Model 103,Garden,1070.0,737.0,0.311215,,137
+P01236,Walking shoes · Model 103,Footwear,3553.0,3106.0,0.125809,4.0,52
+P01237,Wireless earbuds · Model 104,Electronics,4840.0,2472.0,0.489256,4.5,208
+P01238,Electric kettle · Model 104,Home & Kitchen,1441.0,1084.0,0.247745,4.6,196
+P01239,Study guide · Model 104,Books,612.0,425.0,0.305556,3.8,64
+P01240,Skin care kit · Model 104,Beauty,466.0,393.0,0.156652,4.0,62
+P01241,Cotton shirt · Model 104,Apparel,1294.0,780.0,0.397218,4.3,514
+P01242,Training mat · Model 104,Sports,661.0,559.0,0.154312,3.7,158
+P01243,Puzzle set · Model 104,Toys,1050.0,866.0,0.175238,3.8,154
+P01244,Desk organizer · Model 104,Office,593.0,375.0,0.367622,4.7,432
+P01245,Car vacuum · Model 104,Automotive,2320.0,1593.0,0.313362,4.4,269
+P01246,Coffee sampler · Model 104,Grocery,322.0,212.0,0.341615,4.4,128
+P01247,Planter set · Model 104,Garden,1223.0,1107.0,0.094849,2.8,84
+P01248,Walking shoes · Model 104,Footwear,1617.0,1233.0,0.237477,4.5,224
+P01249,Wireless earbuds · Model 105,Electronics,5573.0,4681.0,0.160057,4.0,39
+P01250,Electric kettle · Model 105,Home & Kitchen,1195.0,816.0,0.317155,3.9,21
+P01251,Study guide · Model 105,Books,560.0,375.0,0.330357,4.0,64
+P01252,Skin care kit · Model 105,Beauty,1165.0,840.0,0.27897,4.2,24
+P01253,Cotton shirt · Model 105,Apparel,1099.0,618.0,0.437671,3.5,140
+P01254,Training mat · Model 105,Sports,1574.0,959.0,0.390724,,83
+P01255,Puzzle set · Model 105,Toys,724.0,457.0,0.368785,3.7,134
+P01256,Desk organizer · Model 105,Office,655.0,563.0,0.140458,3.5,39
+P01257,Car vacuum · Model 105,Automotive,1438.0,856.0,0.404729,3.8,407
+P01258,Coffee sampler · Model 105,Grocery,627.0,476.0,0.240829,4.7,46
+P01259,Planter set · Model 105,Garden,1087.0,968.0,0.109476,2.9,24
+P01260,Walking shoes · Model 105,Footwear,1174.0,970.0,0.173765,3.9,34
+P01261,Wireless earbuds · Model 106,Electronics,4724.0,2797.0,0.407917,4.0,90
+P01262,Electric kettle · Model 106,Home & Kitchen,1601.0,1418.0,0.114304,3.7,90
+P01263,Study guide · Model 106,Books,453.0,335.0,0.260486,3.8,82
+P01264,Skin care kit · Model 106,Beauty,1177.0,1059.0,0.100255,4.1,52
+P01265,Cotton shirt · Model 106,Apparel,1276.0,1166.0,0.086207,4.4,145
+P01266,Training mat · Model 106,Sports,1673.0,1220.0,0.270771,3.6,353
+P01267,Puzzle set · Model 106,Toys,760.0,639.0,0.159211,3.7,117
+P01268,Desk organizer · Model 106,Office,786.0,503.0,0.360051,3.8,25
+P01269,Car vacuum · Model 106,Automotive,2413.0,1355.0,0.438458,3.5,23
+P01270,Coffee sampler · Model 106,Grocery,671.0,475.0,0.292101,3.6,731
+P01271,Planter set · Model 106,Garden,1011.0,691.0,0.316518,3.7,470
+P01272,Walking shoes · Model 106,Footwear,1176.0,738.0,0.372449,4.4,
+P01273,Wireless earbuds · Model 107,Electronics,5085.0,2503.0,0.507768,,21
+P01274,Electric kettle · Model 107,Home & Kitchen,944.0,725.0,0.231992,3.8,121
+P01275,Study guide · Model 107,Books,276.0,204.0,0.26087,3.4,14
+P01276,Skin care kit · Model 107,Beauty,485.0,419.0,0.136082,2.7,154
+P01277,Cotton shirt · Model 107,Apparel,753.0,724.0,0.038513,3.7,321
+P01278,Training mat · Model 107,Sports,1405.0,974.0,0.306762,4.4,36
+P01279,Puzzle set · Model 107,Toys,1026.0,640.0,0.376218,2.7,1133
+P01280,Desk organizer · Model 107,Office,625.0,369.0,0.4096,4.7,46
+P01281,Car vacuum · Model 107,Automotive,1033.0,701.0,0.321394,4.4,220
+P01282,Coffee sampler · Model 107,Grocery,406.0,336.0,0.172414,2.9,87
+P01283,Planter set · Model 107,Garden,1124.0,673.0,0.401246,3.8,518
+P01284,Walking shoes · Model 107,Footwear,3157.0,2120.0,0.328476,3.5,74
+P01285,Wireless earbuds · Model 108,Electronics,4139.0,1879.0,0.546026,3.1,236
+P01286,Electric kettle · Model 108,Home & Kitchen,984.0,803.0,0.183943,3.4,90
+P01287,Study guide · Model 108,Books,435.0,321.0,0.262069,3.0,666
+P01288,Skin care kit · Model 108,Beauty,1134.0,892.0,0.213404,4.8,91
+P01289,Cotton shirt · Model 108,Apparel,1584.0,1452.0,0.083333,3.1,125
+P01290,Training mat · Model 108,Sports,1744.0,1412.0,0.190367,4.1,171
+P01291,Puzzle set · Model 108,Toys,1042.0,900.0,0.136276,3.2,30
+P01292,Desk organizer · Model 108,Office,438.0,418.0,0.045662,,304
+P01293,Car vacuum · Model 108,Automotive,2359.0,2068.0,0.123357,4.1,501
+P01294,Coffee sampler · Model 108,Grocery,320.0,255.0,0.203125,4.2,360
+P01295,Planter set · Model 108,Garden,510.0,473.0,0.072549,3.4,128
+P01296,Walking shoes · Model 108,Footwear,2876.0,2339.0,0.186718,4.0,13
+P01297,Wireless earbuds · Model 109,Electronics,3048.0,1547.0,0.492454,4.5,429
+P01298,Electric kettle · Model 109,Home & Kitchen,2564.0,2351.0,0.083073,4.8,41
+P01299,Study guide · Model 109,Books,598.0,545.0,0.088629,4.3,119
+P01300,Skin care kit · Model 109,Beauty,646.0,459.0,0.289474,4.5,165
+P01301,Cotton shirt · Model 109,Apparel,1282.0,1084.0,0.154446,4.0,79
+P01302,Training mat · Model 109,Sports,1556.0,1075.0,0.309126,4.9,19
+P01303,Puzzle set · Model 109,Toys,979.0,752.0,0.231869,3.8,5
+P01304,Desk organizer · Model 109,Office,842.0,711.0,0.155582,2.7,43
+P01305,Car vacuum · Model 109,Automotive,1513.0,1080.0,0.286186,4.7,103
+P01306,Coffee sampler · Model 109,Grocery,719.0,665.0,0.075104,4.2,54
+P01307,Planter set · Model 109,Garden,604.0,436.0,0.278146,3.3,31
+P01308,Walking shoes · Model 109,Footwear,1299.0,870.0,0.330254,4.2,62
+P01309,Wireless earbuds · Model 110,Electronics,3384.0,1589.0,0.530437,3.9,21
+P01310,Electric kettle · Model 110,Home & Kitchen,1557.0,936.0,0.398844,3.3,206
+P01311,Study guide · Model 110,Books,707.0,552.0,0.219236,,17
+P01312,Skin care kit · Model 110,Beauty,516.0,470.0,0.089147,4.2,250
+P01313,Cotton shirt · Model 110,Apparel,1536.0,1193.0,0.223307,3.7,118
+P01314,Training mat · Model 110,Sports,1533.0,1402.0,0.085453,4.0,66
+P01315,Puzzle set · Model 110,Toys,505.0,385.0,0.237624,4.4,59
+P01316,Desk organizer · Model 110,Office,505.0,483.0,0.043564,3.5,92
+P01317,Car vacuum · Model 110,Automotive,1537.0,1362.0,0.113858,3.4,723
+P01318,Coffee sampler · Model 110,Grocery,548.0,435.0,0.206204,2.9,101
+P01319,Planter set · Model 110,Garden,456.0,440.0,0.035088,4.2,50
+P01320,Walking shoes · Model 110,Footwear,3145.0,2173.0,0.309062,4.2,127
+P01321,Wireless earbuds · Model 111,Electronics,2535.0,1185.0,0.532544,3.6,69
+P01322,Electric kettle · Model 111,Home & Kitchen,2342.0,2207.0,0.057643,4.0,7
+P01323,Study guide · Model 111,Books,300.0,190.0,0.366667,4.3,71
+P01324,Skin care kit · Model 111,Beauty,892.0,676.0,0.242152,3.9,72
+P01325,Cotton shirt · Model 111,Apparel,1081.0,695.0,0.357077,3.3,
+P01326,Training mat · Model 111,Sports,810.0,774.0,0.044444,3.9,185
+P01327,Puzzle set · Model 111,Toys,1038.0,599.0,0.422929,4.2,130
+P01328,Desk organizer · Model 111,Office,645.0,436.0,0.324031,3.1,27
+P01329,Car vacuum · Model 111,Automotive,2514.0,1743.0,0.306683,2.9,103
+P01330,Coffee sampler · Model 111,Grocery,491.0,465.0,0.052953,,13
+P01331,Planter set · Model 111,Garden,480.0,420.0,0.125,3.9,61
+P01332,Walking shoes · Model 111,Footwear,2393.0,2040.0,0.147514,3.8,282
+P01333,Wireless earbuds · Model 112,Electronics,1913.0,1436.0,0.249347,3.8,70
+P01334,Electric kettle · Model 112,Home & Kitchen,2685.0,1777.0,0.338175,4.1,550
+P01335,Study guide · Model 112,Books,742.0,573.0,0.227763,4.6,781
+P01336,Skin care kit · Model 112,Beauty,792.0,587.0,0.258838,3.3,41
+P01337,Cotton shirt · Model 112,Apparel,1272.0,912.0,0.283019,2.9,855
+P01338,Training mat · Model 112,Sports,1451.0,1372.0,0.054445,3.9,25
+P01339,Puzzle set · Model 112,Toys,491.0,420.0,0.144603,4.1,29
+P01340,Desk organizer · Model 112,Office,898.0,851.0,0.052339,4.6,48
+P01341,Car vacuum · Model 112,Automotive,2238.0,1639.0,0.26765,4.2,41
+P01342,Coffee sampler · Model 112,Grocery,231.0,203.0,0.121212,4.3,1007
+P01343,Planter set · Model 112,Garden,1024.0,765.0,0.25293,3.3,308
+P01344,Walking shoes · Model 112,Footwear,2979.0,2852.0,0.042632,3.1,10
+P01345,Wireless earbuds · Model 113,Electronics,2201.0,1692.0,0.231259,4.4,135
+P01346,Electric kettle · Model 113,Home & Kitchen,2378.0,1608.0,0.323802,3.5,213
+P01347,Study guide · Model 113,Books,344.0,329.0,0.043605,4.3,115
+P01348,Skin care kit · Model 113,Beauty,903.0,829.0,0.081949,3.7,667
+P01349,Cotton shirt · Model 113,Apparel,1293.0,729.0,0.436195,,272
+P01350,Training mat · Model 113,Sports,2094.0,1411.0,0.32617,3.4,14
+P01351,Puzzle set · Model 113,Toys,853.0,664.0,0.221571,3.9,176
+P01352,Desk organizer · Model 113,Office,583.0,332.0,0.430532,4.4,141
+P01353,Car vacuum · Model 113,Automotive,1041.0,923.0,0.113353,4.7,50
+P01354,Coffee sampler · Model 113,Grocery,548.0,416.0,0.240876,3.9,39
+P01355,Planter set · Model 113,Garden,1230.0,1108.0,0.099187,4.2,164
+P01356,Walking shoes · Model 113,Footwear,3757.0,3095.0,0.176204,3.2,118
+P01357,Wireless earbuds · Model 114,Electronics,3274.0,2469.0,0.245877,4.3,315
+P01358,Electric kettle · Model 114,Home & Kitchen,2471.0,1979.0,0.19911,4.3,191
+P01359,Study guide · Model 114,Books,652.0,417.0,0.360429,4.7,15
+P01360,Skin care kit · Model 114,Beauty,702.0,661.0,0.058405,4.2,140
+P01361,Cotton shirt · Model 114,Apparel,976.0,749.0,0.232582,3.8,342
+P01362,Training mat · Model 114,Sports,1000.0,594.0,0.406,4.2,91
+P01363,Puzzle set · Model 114,Toys,413.0,242.0,0.414044,3.9,38
+P01364,Desk organizer · Model 114,Office,712.0,638.0,0.103933,3.9,172
+P01365,Car vacuum · Model 114,Automotive,1683.0,1450.0,0.138443,4.5,192
+P01366,Coffee sampler · Model 114,Grocery,400.0,306.0,0.235,3.0,24
+P01367,Planter set · Model 114,Garden,1235.0,995.0,0.194332,4.5,338
+P01368,Walking shoes · Model 114,Footwear,3267.0,2348.0,0.281298,,69
+P01369,Wireless earbuds · Model 115,Electronics,1875.0,1461.0,0.2208,4.4,274
+P01370,Electric kettle · Model 115,Home & Kitchen,2297.0,1551.0,0.324771,4.4,180
+P01371,Study guide · Model 115,Books,280.0,168.0,0.4,3.2,50
+P01372,Skin care kit · Model 115,Beauty,1325.0,851.0,0.357736,4.0,214
+P01373,Cotton shirt · Model 115,Apparel,967.0,882.0,0.087901,4.1,29
+P01374,Training mat · Model 115,Sports,1931.0,1840.0,0.047126,4.1,11
+P01375,Puzzle set · Model 115,Toys,388.0,233.0,0.399485,4.5,5
+P01376,Desk organizer · Model 115,Office,321.0,254.0,0.208723,4.4,93
+P01377,Car vacuum · Model 115,Automotive,2742.0,1674.0,0.389497,3.6,131
+P01378,Coffee sampler · Model 115,Grocery,342.0,264.0,0.22807,4.4,
+P01379,Planter set · Model 115,Garden,1082.0,986.0,0.088725,4.5,248
+P01380,Walking shoes · Model 115,Footwear,3205.0,2166.0,0.324181,3.6,73
+P01381,Wireless earbuds · Model 116,Electronics,2071.0,1139.0,0.450024,4.1,270
+P01382,Electric kettle · Model 116,Home & Kitchen,1400.0,1049.0,0.250714,4.2,2051
+P01383,Study guide · Model 116,Books,403.0,274.0,0.320099,3.9,203
+P01384,Skin care kit · Model 116,Beauty,1276.0,913.0,0.284483,3.6,53
+P01385,Cotton shirt · Model 116,Apparel,829.0,663.0,0.200241,4.1,149
+P01386,Training mat · Model 116,Sports,1510.0,914.0,0.394702,3.7,270
+P01387,Puzzle set · Model 116,Toys,674.0,395.0,0.413947,,145
+P01388,Desk organizer · Model 116,Office,651.0,563.0,0.135177,4.2,15
+P01389,Car vacuum · Model 116,Automotive,1250.0,774.0,0.3808,4.1,29
+P01390,Coffee sampler · Model 116,Grocery,451.0,364.0,0.192905,3.1,23
+P01391,Planter set · Model 116,Garden,419.0,380.0,0.093079,4.3,44
+P01392,Walking shoes · Model 116,Footwear,1169.0,1085.0,0.071856,3.8,183
+P01393,Wireless earbuds · Model 117,Electronics,3131.0,2383.0,0.238901,4.5,32
+P01394,Electric kettle · Model 117,Home & Kitchen,857.0,687.0,0.198366,3.7,193
+P01395,Study guide · Model 117,Books,270.0,197.0,0.27037,3.8,257
+P01396,Skin care kit · Model 117,Beauty,1312.0,1043.0,0.20503,3.7,11
+P01397,Cotton shirt · Model 117,Apparel,1642.0,1163.0,0.291717,4.2,465
+P01398,Training mat · Model 117,Sports,1527.0,1317.0,0.137525,4.4,182
+P01399,Puzzle set · Model 117,Toys,851.0,716.0,0.158637,4.1,173
+P01400,Desk organizer · Model 117,Office,640.0,520.0,0.1875,3.9,22
+P01401,Car vacuum · Model 117,Automotive,1002.0,641.0,0.360279,3.9,153
+P01402,Coffee sampler · Model 117,Grocery,697.0,459.0,0.341463,4.8,58
+P01403,Planter set · Model 117,Garden,1224.0,1048.0,0.143791,3.7,84
+P01404,Walking shoes · Model 117,Footwear,2065.0,1287.0,0.376755,4.2,102
+P01405,Wireless earbuds · Model 118,Electronics,3038.0,2104.0,0.307439,3.2,240
+P01406,Electric kettle · Model 118,Home & Kitchen,2466.0,2341.0,0.050689,,63
+P01407,Study guide · Model 118,Books,601.0,549.0,0.086522,4.8,70
+P01408,Skin care kit · Model 118,Beauty,1306.0,961.0,0.264165,4.2,254
+P01409,Cotton shirt · Model 118,Apparel,1380.0,870.0,0.369565,3.1,23
+P01410,Training mat · Model 118,Sports,1652.0,1331.0,0.19431,3.1,146
+P01411,Puzzle set · Model 118,Toys,554.0,326.0,0.411552,3.7,114
+P01412,Desk organizer · Model 118,Office,575.0,394.0,0.314783,4.7,633
+P01413,Car vacuum · Model 118,Automotive,1428.0,1281.0,0.102941,4.2,17
+P01414,Coffee sampler · Model 118,Grocery,374.0,219.0,0.414439,4.2,15
+P01415,Planter set · Model 118,Garden,1144.0,694.0,0.393357,3.8,96
+P01416,Walking shoes · Model 118,Footwear,1645.0,1089.0,0.337994,3.7,76
+P01417,Wireless earbuds · Model 119,Electronics,1985.0,1380.0,0.304786,4.1,73
+P01418,Electric kettle · Model 119,Home & Kitchen,2284.0,1689.0,0.260508,4.0,91
+P01419,Study guide · Model 119,Books,648.0,565.0,0.128086,4.3,122
+P01420,Skin care kit · Model 119,Beauty,508.0,485.0,0.045276,4.1,88
+P01421,Cotton shirt · Model 119,Apparel,852.0,777.0,0.088028,3.1,23
+P01422,Training mat · Model 119,Sports,835.0,599.0,0.282635,4.2,26
+P01423,Puzzle set · Model 119,Toys,893.0,637.0,0.286674,3.6,390
+P01424,Desk organizer · Model 119,Office,774.0,589.0,0.239018,4.5,46
+P01425,Car vacuum · Model 119,Automotive,2271.0,1710.0,0.247028,,114
+P01426,Coffee sampler · Model 119,Grocery,435.0,304.0,0.301149,4.1,18
+P01427,Planter set · Model 119,Garden,1071.0,731.0,0.31746,4.6,217
+P01428,Walking shoes · Model 119,Footwear,1876.0,1547.0,0.175373,3.3,15
+P01429,Wireless earbuds · Model 120,Electronics,5231.0,3576.0,0.316383,4.0,383
+P01430,Electric kettle · Model 120,Home & Kitchen,1123.0,661.0,0.411398,3.7,141
+P01431,Study guide · Model 120,Books,570.0,503.0,0.117544,3.7,
+P01432,Skin care kit · Model 120,Beauty,504.0,391.0,0.224206,3.2,145
+P01433,Cotton shirt · Model 120,Apparel,1339.0,1108.0,0.172517,2.7,368
+P01434,Training mat · Model 120,Sports,2088.0,1671.0,0.199713,3.8,784
+P01435,Puzzle set · Model 120,Toys,722.0,410.0,0.432133,3.5,120
+P01436,Desk organizer · Model 120,Office,667.0,588.0,0.118441,4.1,104
+P01437,Car vacuum · Model 120,Automotive,1596.0,955.0,0.401629,3.6,16
+P01438,Coffee sampler · Model 120,Grocery,296.0,201.0,0.320946,3.3,76
+P01439,Planter set · Model 120,Garden,766.0,681.0,0.110966,4.1,596
+P01440,Walking shoes · Model 120,Footwear,2556.0,2029.0,0.206182,3.0,315

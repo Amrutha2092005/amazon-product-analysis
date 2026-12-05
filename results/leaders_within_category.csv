@@ -1,0 +1,37 @@
+category,product_name,product_id,review_count,rank
+Apparel,Cotton shirt · Model 034,P00401,1472,1
+Apparel,Cotton shirt · Model 039,P00461,872,2
+Apparel,Cotton shirt · Model 112,P01337,855,3
+Automotive,Car vacuum · Model 078,P00933,3112,1
+Automotive,Car vacuum · Model 007,P00081,2048,2
+Automotive,Car vacuum · Model 110,P01317,723,3
+Beauty,Skin care kit · Model 079,P00940,3273,1
+Beauty,Skin care kit · Model 002,P00016,2269,2
+Beauty,Skin care kit · Model 020,P00232,1607,3
+Books,Study guide · Model 042,P00495,819,1
+Books,Study guide · Model 112,P01335,781,2
+Books,Study guide · Model 063,P00747,763,3
+Electronics,Wireless earbuds · Model 097,P01153,1804,1
+Electronics,Wireless earbuds · Model 084,P00997,753,2
+Electronics,Wireless earbuds · Model 002,P00013,573,3
+Footwear,Walking shoes · Model 031,P00372,1768,1
+Footwear,Walking shoes · Model 073,P00876,1208,2
+Footwear,Walking shoes · Model 098,P01176,1196,3
+Garden,Planter set · Model 081,P00971,1376,1
+Garden,Planter set · Model 052,P00623,969,2
+Garden,Planter set · Model 022,P00263,641,3
+Grocery,Coffee sampler · Model 074,P00886,1718,1
+Grocery,Coffee sampler · Model 056,P00670,1344,2
+Grocery,Coffee sampler · Model 067,P00802,1145,3
+Home & Kitchen,Electric kettle · Model 116,P01382,2051,1
+Home & Kitchen,Electric kettle · Model 025,P00290,1470,2
+Home & Kitchen,Electric kettle · Model 022,P00254,1164,3
+Office,Desk organizer · Model 017,P00200,5131,1
+Office,Desk organizer · Model 012,P00140,2897,2
+Office,Desk organizer · Model 045,P00536,2727,3
+Sports,Training mat · Model 074,P00882,1342,1
+Sports,Training mat · Model 075,P00894,988,2
+Sports,Training mat · Model 070,P00834,845,3
+Toys,Puzzle set · Model 064,P00763,1205,1
+Toys,Puzzle set · Model 107,P01279,1133,2
+Toys,Puzzle set · Model 020,P00235,647,3
